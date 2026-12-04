@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="../index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月14日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="../index.html">首页</a> <a href="../categories/index.html" class="is-active">分类</a> <a href="../archive/index.html">月份存档</a> <a href="../about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="models.html" class="is-active">模型与产品</a>
+      <a href="safety.html">安全与治理</a>
+      <a href="research.html">开源与研究</a>
+      <a href="chips.html">芯片与算力</a>
+      <a href="policy.html">政策监管</a>
+      <a href="industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="models.html" class="is-active">模型与产品</a>
+      <a class="nav-cat" href="safety.html">安全与治理</a>
+      <a class="nav-cat" href="research.html">开源与研究</a>
+      <a class="nav-cat" href="chips.html">芯片与算力</a>
+      <a class="nav-cat" href="policy.html">政策监管</a>
+      <a class="nav-cat" href="industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="page-head cat-list">
   <div class="crumb-row">
     <a class="crumb" href="../index.html">首页</a>
@@ -43,8 +63,64 @@
   </div>
   <p class="section">分类</p>
   <h1>模型与产品</h1>
-  <p class="dek">共 50 篇，按日期从新到旧。</p>
+  <p class="dek">共 53 篇，按日期从新到旧。</p>
   <ul class="index-list">
+    <li class="has-thumb" data-category="models">
+      <img src="../images/nci-scientist-laboratory-2005.jpg" alt="美国国家癌症研究所实验室中工作的科研人员" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/google-medgemma-2.html">谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2：称其为迄今最先进的开放医疗模型，基于 Gemma 4 并在扩大的临床知识上训练；提供 MedGemma 2 26B（混合专家，推理时仅激活 40 亿参数）与面向手机、平板和笔记本、可在护理点完全离线运行的 MedGemma 2 E4B；文章写明相关应用须在临床人员监督下使用，可查询授权病历、按指南计算临床评分并引用来源；即日起可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama 等平台获取</a></h3>
+        <p class="byline">2026-12-03 · Google</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/googleplex-outside-2017.jpg" alt="加州山景城谷歌总部 Googleplex 外景" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/google-gemini-4-live.html">谷歌宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate：称可将首次音频等待时间较 Gemini 3.8 Live 缩短逾三倍至 0.39 秒，并提供可调思维强度；Live Translate 将 70 多种语言的首次翻译等待时间由逾三秒降至两秒以内，开发者可使用逾 2,000 种预设语音；模型已开始在 Gemini 应用、Antigravity、Google AI Studio 与 Gemini Live API 上线，并正推向搜索、Google 翻译、Google Meet 及智能眼镜</a></h3>
+        <p class="byline">2026-12-02 · Google</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/chatgpt-smartphone-laptop-2023.jpg" alt="手机上打开的 ChatGPT 应用与笔记本电脑" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/openai-dots-plus-worldwide.html">OpenAI 宣布将 dots 推向全球 ChatGPT Plus，并扩大至欧洲经济区、英国与瑞士：称 dots 现已在 Plus、Pro、Business Standard 与 Business Premium 套餐全球可用，并在 ChatGPT Enterprise 上默认开启；文章称 dots 是可承担持续性任务的主动式个人助理，并同时为 Plus、Pro 与 Business 用户推出更新后的移动端体验</a></h3>
+        <p class="byline">2026-12-02 · OpenAI</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/nvidia-hq-santa-clara.jpg" alt="加州圣克拉拉的英伟达总部大楼" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/nvidia-nemotron-4.html">英伟达在华盛顿哥伦比亚特区 GTC 宣布 Nemotron 4 开放模型家族：称首款 Nemotron 4 Super 计划于 2027 年初推出，面向企业代理与知识工作，并称在编程、数学和多语言基准上吞吐量最高可达 5 倍；同期公布 80 亿参数的开放决策模型 Nemotron 3.5 Decision（定于本月晚些时候推出），以及与微软等机构共同推出的 Model Risk Bench</a></h3>
+        <p class="byline">2026-12-01 · NVIDIA</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/amazon-datacenter.jpg" alt="俄勒冈州 Boardman 的亚马逊数据中心" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/amazon-ergo.html">亚马逊 Frontier Model Research 发布完全开放权重模型 Amazon Ergo：称其为面向企业代理与软件工程的代理式推理模型，采用混合专家架构，总参数 1.1 万亿、每个 token 仅使用 550 亿活跃参数，上下文窗口为 100 万 token、最大输出 12.8 万 token；公司称在其报告的七项编程基准上居美国开放权重模型第一，并在 Amazon Bedrock 上以每百万输入 token 1 美元、输出 3 美元计费，标准输出速度超过每秒 400 个 token；权重按 Amazon Ergo Open-Weights License 免费提供，可用 SGLang 或 vLLM 自行部署</a></h3>
+        <p class="byline">2026-12-01 · Amazon Frontier Model Research</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/amazon-datacenter.jpg" alt="俄勒冈州 Boardman 的亚马逊数据中心" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/aws-quick-docs-sheets-slides.html">亚马逊云科技（AWS）宣布 AWS Quick 更新：推出面向人与代理共同工作的 AI 原生办公工具 Quick Docs、Quick Sheets 与 Quick Slides；Quick Docs 将于 12 月起向客户提供预览，其背后技术已有逾 15 万名亚马逊员工每月使用，Quick Sheets 与 Quick Slides 将于 2027 年 1 月提供预览；同时推出覆盖汽车、金融、法律、生命科学、油气、电力公用与电信七个行业的目录（即日起预览）；并称计划在 2027 年与惠普合作，在部分 HP AI PC 上提供带混合推理的 Quick</a></h3>
+        <p class="byline">2026-11-30 · Amazon / AWS</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="models">
+      <img src="../images/apple-park-visitor-center.jpg" alt="库比蒂诺 Apple Park 访客中心内景" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="../posts/apple-siri-ai-news-publishers.html">苹果宣布与多家新闻机构达成商业合作，以便在 Siri AI 的回答中提供新闻内容：称将把选定出版物的既往与实时报道纳入 Siri AI 的广域世界知识回答，并在回答中附上来源链接；首批参与者包括美联社、The Atlantic、澳大利亚广播公司、BBC、CNN、卫报、华盛顿邮报、今日美国等，还将有更多出版机构加入；Siri AI 目前为测试版，在 iOS 27.2 等系统上提供英语、法语、日语、韩语、葡萄牙语和西班牙语，未满 13 岁用户不可使用，且目前在欧盟的 iOS、iPadOS 与 watchOS 上不可用</a></h3>
+        <p class="byline">2026-11-30 · Apple</p>
+      </div>
+    </li>
     <li class="has-thumb" data-category="models">
       <img src="../images/openai-pioneer-building.jpg" alt="旧金山 Pioneer Building 外景" width="220" height="150">
       <div>
@@ -453,5 +529,16 @@
   <p class="foot"><a href="index.html">返回全部分类</a></p>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>

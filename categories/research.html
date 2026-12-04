@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="../index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月14日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="../index.html">首页</a> <a href="../categories/index.html" class="is-active">分类</a> <a href="../archive/index.html">月份存档</a> <a href="../about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="models.html">模型与产品</a>
+      <a href="safety.html">安全与治理</a>
+      <a href="research.html" class="is-active">开源与研究</a>
+      <a href="chips.html">芯片与算力</a>
+      <a href="policy.html">政策监管</a>
+      <a href="industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="models.html">模型与产品</a>
+      <a class="nav-cat" href="safety.html">安全与治理</a>
+      <a class="nav-cat" href="research.html" class="is-active">开源与研究</a>
+      <a class="nav-cat" href="chips.html">芯片与算力</a>
+      <a class="nav-cat" href="policy.html">政策监管</a>
+      <a class="nav-cat" href="industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="page-head cat-list">
   <div class="crumb-row">
     <a class="crumb" href="../index.html">首页</a>
@@ -45,6 +65,14 @@
   <h1>开源与研究</h1>
   <p class="dek">共 45 篇，按日期从新到旧。</p>
   <ul class="index-list">
+    <li class="has-thumb" data-category="research">
+      <img src="../images/wikimedia-servers-2015.jpg" alt="维基媒体基金会数据中心里的服务器与光纤线缆" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a>
+        <h3><a href="../posts/anthropic-finding-logic-bugs.html">Anthropic 前沿红队发表《Finding logic bugs without general-purpose bug oracles》：在由 SQLite、zstd、brotli 与 image-png 中 21 个已修补历史逻辑漏洞组成的基准上，称在标准智能体框架 Claude Code 中运行的 Claude 在未提供提示的情况下复现了其中 11 个，而依赖模糊测试或符号执行的更复杂方法在同等设置下一个都未复现；团队并称由此发现了 Caliptra、macOS、eBPF 与 Rust 编译器中此前未知的逻辑漏洞</a></h3>
+        <p class="byline">2026-12-02 · Anthropic</p>
+      </div>
+    </li>
     <li class="has-thumb" data-category="research">
       <img src="../images/nci-scientist-laboratory-2005.jpg" alt="美国国家癌症研究所实验室中工作的科研人员" width="220" height="150">
       <div>
@@ -416,5 +444,16 @@
   <p class="foot"><a href="index.html">返回全部分类</a></p>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>

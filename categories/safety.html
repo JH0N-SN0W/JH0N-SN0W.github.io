@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="../index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月14日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="../index.html">首页</a> <a href="../categories/index.html" class="is-active">分类</a> <a href="../archive/index.html">月份存档</a> <a href="../about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="models.html">模型与产品</a>
+      <a href="safety.html" class="is-active">安全与治理</a>
+      <a href="research.html">开源与研究</a>
+      <a href="chips.html">芯片与算力</a>
+      <a href="policy.html">政策监管</a>
+      <a href="industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="models.html">模型与产品</a>
+      <a class="nav-cat" href="safety.html" class="is-active">安全与治理</a>
+      <a class="nav-cat" href="research.html">开源与研究</a>
+      <a class="nav-cat" href="chips.html">芯片与算力</a>
+      <a class="nav-cat" href="policy.html">政策监管</a>
+      <a class="nav-cat" href="industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="page-head cat-list">
   <div class="crumb-row">
     <a class="crumb" href="../index.html">首页</a>
@@ -43,8 +63,32 @@
   </div>
   <p class="section">分类</p>
   <h1>安全与治理</h1>
-  <p class="dek">共 50 篇，按日期从新到旧。</p>
+  <p class="dek">共 53 篇，按日期从新到旧。</p>
   <ul class="index-list">
+    <li class="has-thumb" data-category="safety">
+      <img src="../images/sam-altman-2019.jpg" alt="Sam Altman 2019 年在台上发言" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a>
+        <h3><a href="../posts/openai-people-must-remain-in-control.html">OpenAI 发表由 Sam Altman、Greg Brockman 与公司署名的文章《People must remain in control of the future》：提出应就超级智能相对人类的聪明程度设定可随安全、安保与对齐技术信心演进而调整的限度，并主张在跨越连续能力门槛前须证明已有足够保障措施；文中称 9 月曾暂停其当时最强模型的训练与评估以开展安全与安保工作，并决定公布其 perplexity 进展以便建立共同的能力衡量；文章写道，宁愿永不建造超级智能，也不愿以放弃人类对自身未来控制权的方式建造它</a></h3>
+        <p class="byline">2026-11-30 · OpenAI / Sam Altman / Greg Brockman</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="safety">
+      <img src="../images/wikimedia-servers-2015.jpg" alt="维基媒体基金会数据中心里的服务器与光纤线缆" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a>
+        <h3><a href="../posts/anthropic-edk2-cve-2026-97631.html">Anthropic 前沿红队发布研究报告：称在 9 月初使用未发布的内部研究模型分析开源服务器固件项目 EDK II 的网络代码，发现远程代码执行漏洞 CVE-2026-97631；该漏洞存在于 TianoCore EDK II 网络启动驱动中，可追溯至 2008 年 4 月，TianoCore 按 CVSS 4.0 评为 9.5/10；团队在受控实验室复现并确认可执行代码，Claude 编写的补丁经团队验证后提交维护者，精炼版本于 10 月 15 日合入参考代码；文章称谷歌团队几乎同时独立发现同一漏洞，双方随后协作披露</a></h3>
+        <p class="byline">2026-11-30 · Anthropic</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="safety">
+      <img src="../images/dario-amodei-disrupt-2023.jpg" alt="Anthropic CEO Dario Amodei 2023 年在 TechCrunch Disrupt 台上" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a>
+        <h3><a href="../posts/anthropic-amodei-pace-frontier-part-2.html">Anthropic 首席执行官 Dario Amodei 发表《We Must Pace the Frontier, Part 2》：提出前沿人工智能立法的五项原则，并称公司已将下一代模型的预训练从 11 月推迟至少六周至 1 月，主要为改进模型权重安保与对齐质量；文章写明此次推迟并非由于已发生或可信的安全事件，若 1 月前对安全与安保进展不满意将延长推迟；近几个月已把数十名主要来自强化学习、预训练与推理团队的技术员工调往对齐、安全、监测与防护项目，并正在再调动逾 100 人</a></h3>
+        <p class="byline">2026-11-30 · Dario Amodei</p>
+      </div>
+    </li>
     <li class="has-thumb" data-category="safety">
       <img src="../images/server-room-pd.jpg" alt="服务器机房资料图" width="220" height="150">
       <div>
@@ -455,5 +499,16 @@
   <p class="foot"><a href="index.html">返回全部分类</a></p>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>
