@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic 前沿红队发表《Finding logic bugs without general-purpose bug oracles》：在由 SQLite、zstd、brotli 与 image-png 中 21 个已修补历史逻辑漏洞组成的基准上，称在标准智能体框架 Claude Code 中运行的 Claude 在未提供提示的情况下复现了其中 11 个，而依赖模糊测试或符号执行的更复杂方法在同等设置下一个都未复现；团队并称由此发现了 Caliptra、macOS、eBPF 与 Rust 编译器中此前未知的逻辑漏洞 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="research">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/research.html">开源与研究</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a>
+  </div>
+<h1>Anthropic 前沿红队发表《Finding logic bugs without general-purpose bug oracles》：在由 SQLite、zstd、brotli 与 image-png 中 21 个已修补历史逻辑漏洞组成的基准上，称在标准智能体框架 Claude Code 中运行的 Claude 在未提供提示的情况下复现了其中 11 个，而依赖模糊测试或符号执行的更复杂方法在同等设置下一个都未复现；团队并称由此发现了 Caliptra、macOS、eBPF 与 Rust 编译器中此前未知的逻辑漏洞</h1>
+  <p class="byline">2026-12-02 · Anthropic</p>
+  <figure class="figure">
+    <img src="../images/wikimedia-servers-2015.jpg" alt="维基媒体基金会数据中心里的服务器与光纤线缆" width="1600" height="1067">
+    <figcaption>相关图片：维基媒体基金会的服务器设备（2015 年拍摄），用于示意软件与基础设施，不是本次基准测试、Claude Code 界面或所提及代码库的现场。图片来源：VGrigas (WMF) / <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015.jpg">维基共享资源</a>，作者本人作品，以 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 授权，可署名转载。本站缩小至 1600 像素宽，缩小后的副本仍为 CC BY-SA 3.0。</figcaption>
+  </figure>
+  <div class="body">
+<p>Anthropic 前沿红队于 2026 年 12 月 2 日发表研究报告《Finding logic bugs without general-purpose bug oracles》，作者为 Marius Fleischer、Alex Matrosov、Nicholas Carlini 与 Milad Nasr。文章把逻辑漏洞定义为软件行为与其应遵守的隐含规则（不变量）相冲突；与内存安全漏洞不同，逻辑漏洞通常不会让程序崩溃或触发通用「漏洞预言机」，因此更难自动发现。</p>
+<p>研究团队收集了 21 个已被修补的历史逻辑漏洞作为基准，分别来自 SQLite（9 个）、zstd（3 个）、brotli（1 个）和 image-png（8 个），披露时间介于 2016 年至 2026 年。测试时只向模型提供未打补丁的源代码，并要求其提交能触发该漏洞的输入；为接近零日发现场景，复现尝试中不向模型提供已修补的提交。每种方法对每个漏洞运行三次，报告三次运行中复现到的漏洞总数。</p>
+<blockquote class="pull">在未提供提示的情况下，于标准智能体框架 Claude Code 中运行的 Claude 复现了 21 个历史逻辑漏洞中的 11 个；更复杂的方法在同等设置下一个都未复现。</blockquote>
+<p>文章称，较简单的技术取得了最好结果：在标准智能体框架（Claude Code）中运行 Claude，在未提供任何提示或信息的情况下复现了 21 个漏洞中的 11 个；而依赖模糊测试或符号执行的更复杂技术，在同一设置下复现数为零。作者因此建议防御方先把这些简单方法应用到自己的代码库，再考虑投入专门工具。</p>
+<p>文章还写明，团队评估了模型在四个目标程序上发现此前未知逻辑漏洞的能力，并称在这一工作中发现了开放源代码硅根信任 IP Caliptra、macOS、eBPF 与 Rust 编译器中的逻辑漏洞。基准构造、复现计数及新发现陈述均为该研究报告所载，本站未复现实验。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://www.anthropic.com/research/finding-logic-bugs">Anthropic：Finding logic bugs without general-purpose bug oracles（2026-12-02，Frontier Red Team：Marius Fleischer、Alex Matrosov、Nicholas Carlini、Milad Nasr）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。21 个历史漏洞的构成、11 个被复现的结果、更复杂方法为零的对比，以及对 Caliptra、macOS、eBPF 与 Rust 编译器中未知漏洞的陈述，均转述 12 月 2 日 Anthropic 研究报告，本站未复现实验或审计评分方法。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
