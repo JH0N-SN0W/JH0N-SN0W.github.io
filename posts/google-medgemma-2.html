@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2：称其为迄今最先进的开放医疗模型，基于 Gemma 4 并在扩大的临床知识上训练；提供 MedGemma 2 26B（混合专家，推理时仅激活 40 亿参数）与面向手机、平板和笔记本、可在护理点完全离线运行的 MedGemma 2 E4B；文章写明相关应用须在临床人员监督下使用，可查询授权病历、按指南计算临床评分并引用来源；即日起可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama 等平台获取 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="models">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/models.html">模型与产品</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+  </div>
+<h1>谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2：称其为迄今最先进的开放医疗模型，基于 Gemma 4 并在扩大的临床知识上训练；提供 MedGemma 2 26B（混合专家，推理时仅激活 40 亿参数）与面向手机、平板和笔记本、可在护理点完全离线运行的 MedGemma 2 E4B；文章写明相关应用须在临床人员监督下使用，可查询授权病历、按指南计算临床评分并引用来源；即日起可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama 等平台获取</h1>
+  <p class="byline">2026-12-03 · Google</p>
+  <figure class="figure">
+    <img src="../images/nci-scientist-laboratory-2005.jpg" alt="美国国家癌症研究所实验室中工作的科研人员" width="1600" height="1067">
+    <figcaption>相关图片：美国国家癌症研究所（NCI）实验室中一名科研人员在工作（2005 年拍摄），用于示意临床与生物医学研究场景，不是 MedGemma 2 的产品界面或谷歌本次发布会现场。图片来源：Diane A. Reid / National Cancer Institute / <a href="https://commons.wikimedia.org/wiki/File:Scientist_working_in_laboratory.jpg">维基共享资源</a>；属美国联邦政府公有领域，可自由转载。本站缩小至 1600 像素宽。</figcaption>
+  </figure>
+  <div class="body">
+<p>谷歌于 2026 年 12 月 3 日在 The Keyword 发表由 Google Research 产品经理 Gaurav Mohta 与工程经理 Daniel Golden 署名的文章《Introducing MedGemma 2: our most advanced open model for healthcare》，宣布发布 MedGemma 2，并称其为面向健康人工智能开发者的迄今最先进开放模型。文章写道，该模型基于 Gemma 4，并在扩大的临床知识上训练，旨在让开发者构建可在真实临床工作流中协助医务人员的工具；相关应用被设计为须在临床人员监督下使用，可帮助标记缺失信息、从经授权的病历中提取内容、按既有指南评估临床评分，并在临床指南基础上回答医学问题。</p>
+<blockquote class="pull">MedGemma 2 26B（混合专家）在推理时仅激活 40 亿参数；MedGemma 2 E4B 则面向手机、平板和笔记本，可在护理点完全离线运行。</blockquote>
+<p>文章称，自 2025 年推出 MedGemma 以来的 18 个月里，开发者下载量已超过 1,000 万次，并创建了逾 1,000 个专用衍生模型；其基础研究最近发表于《Nature Medicine》。文章介绍的能力包括：使用 FHIR 查询和推理电子病历；生成可在开发者自有安全环境中运行的代码，以按既有指南计算临床评分；检索 PubMed 等医学文献或医院自有诊疗规范并引用原文，供临床人员核对。文章同时强调，开发者仍须在各自临床环境中自行适配并验证工具。</p>
+<p>在规格方面，文章列出两个版本：MedGemma 2 26B（混合专家，mixture-of-experts）在推理时只激活 40 亿参数，面向服务器与本地托管；MedGemma 2 E4B 针对设备端部署，内存占用较低，可在护理点完全离线运行。文章并举例称，Jacaranda Health 曾微调此前的 MedGemma，将其孕产妇健康平台 PROMPTS 扩展到当地语言使用者；印度新德里全印医学科学研究所（AIIMS）正在适配 MedGemma 及其他开放模型，以评估门诊分诊和皮肤科筛查等应用。</p>
+<p>文章写明，MedGemma 2 即日起可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama、Unsloth、MLX 及多家第三方生态获取；Google Cloud 客户可通过 Gemini 平台部署，开发者也可在 Hugging Face 上使用 LiteRT-LM 检查点在设备上试验 E4B。更技术的细节指向同期的 Google Research Blog。下载量、衍生模型数量及合作机构用例均为谷歌文中陈述。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Google The Keyword：Introducing MedGemma 2: our most advanced open model for healthcare（2026-12-03，Gaurav Mohta、Daniel Golden / Google Research）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。模型定位、须在临床人员监督下使用、26B 与 E4B 规格、下载与衍生模型数字及上线渠道，均转述 12 月 3 日谷歌官方博客。本站未评估其临床效果，文中亦写明工具须由开发者在各自环境中验证。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
