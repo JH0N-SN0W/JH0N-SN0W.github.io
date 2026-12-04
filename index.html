@@ -7,124 +7,185 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月25日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="index.html" class="is-active">首页</a> <a href="categories/index.html">分类</a> <a href="archive/index.html">月份存档</a> <a href="about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="categories/models.html">模型与产品</a>
+      <a href="categories/safety.html">安全与治理</a>
+      <a href="categories/research.html">开源与研究</a>
+      <a href="categories/chips.html">芯片与算力</a>
+      <a href="categories/policy.html">政策监管</a>
+      <a href="categories/industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="index.html" class="is-active">首页</a>
+        <a href="archive/index.html">月份存档</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="index.html" class="is-active">首页</a>
+          <a href="archive/index.html">月份存档</a>
+          <a href="about.html">关于</a>
         </div>
-      </header>
+      </nav>
+    </div>
+  </header>
+
+  <div class="focus-ticker" aria-label="今日焦点">
+    <div class="focus-ticker-inner">
+      <span class="focus-label">今日焦点</span>
+      <div class="focus-track-wrap">
+        <div class="focus-track">
+          <a href="posts/nvidia-huang-senate-hearing.html">英伟达首席执行官黄仁勋出席美国参议院银行委员会公开听证会「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」</a>
+          <a href="posts/google-medgemma-2.html">谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2</a>
+          <a href="posts/google-gemini-4-live.html">谷歌宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate</a>
+          <a href="posts/openai-dots-plus-worldwide.html">OpenAI 将 dots 推向全球 ChatGPT Plus，并扩大至欧洲经济区、英国与瑞士</a>
+          <a href="posts/joint-pqc-statement.html">亚马逊、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 发表后量子密码迁移联合声明</a>
+          <a href="posts/anthropic-finding-logic-bugs.html">Anthropic 前沿红队发布用大语言模型发现逻辑漏洞的研究，盲测中智能体代码审查复现 21 个历史漏洞中的 11 个</a>
+          <a href="posts/amazon-ergo.html">亚马逊推出开放权重基础模型 Amazon Ergo（1.1 万亿参数，已上线 Bedrock）</a>
+          <a href="posts/nvidia-kyber-galaxy-spacex.html">英伟达与 SpaceX 共同设计面向轨道数据中心的 Kyber Galaxy / Vera Rubin NVL72 平台</a>
+          <a href="posts/nvidia-nemotron-4.html">英伟达在华盛顿哥伦比亚特区 GTC 宣布 Nemotron 4 开放模型家族，Super 计划 2027 年初推出</a>
+          <a href="posts/openai-aws-reinvent-2026.html">OpenAI 与 AWS 在 re:Invent 扩大合作，Daybreak 的 GPT-6 Cyber / Sol / Luna 在 Bedrock 上线</a>
+          <a href="posts/nvidia-huang-senate-hearing.html">英伟达首席执行官黄仁勋出席美国参议院银行委员会公开听证会「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」</a>
+          <a href="posts/google-medgemma-2.html">谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2</a>
+          <a href="posts/google-gemini-4-live.html">谷歌宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate</a>
+          <a href="posts/openai-dots-plus-worldwide.html">OpenAI 将 dots 推向全球 ChatGPT Plus，并扩大至欧洲经济区、英国与瑞士</a>
+          <a href="posts/joint-pqc-statement.html">亚马逊、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 发表后量子密码迁移联合声明</a>
+          <a href="posts/anthropic-finding-logic-bugs.html">Anthropic 前沿红队发布用大语言模型发现逻辑漏洞的研究，盲测中智能体代码审查复现 21 个历史漏洞中的 11 个</a>
+          <a href="posts/amazon-ergo.html">亚马逊推出开放权重基础模型 Amazon Ergo（1.1 万亿参数，已上线 Bedrock）</a>
+          <a href="posts/nvidia-kyber-galaxy-spacex.html">英伟达与 SpaceX 共同设计面向轨道数据中心的 Kyber Galaxy / Vera Rubin NVL72 平台</a>
+          <a href="posts/nvidia-nemotron-4.html">英伟达在华盛顿哥伦比亚特区 GTC 宣布 Nemotron 4 开放模型家族，Super 计划 2027 年初推出</a>
+          <a href="posts/openai-aws-reinvent-2026.html">OpenAI 与 AWS 在 re:Invent 扩大合作，Daybreak 的 GPT-6 Cyber / Sol / Luna 在 Bedrock 上线</a>
+        </div>
+      </div>
     </div>
   </div>
   <div class="wrap">
 <main>
-<div class="cat-bar" aria-label="内容分类">
-  <a class="cat-pill" href="categories/models.html">模型与产品</a>
-  <a class="cat-pill" href="categories/safety.html">安全与治理</a>
-  <a class="cat-pill" href="categories/research.html">开源与研究</a>
-  <a class="cat-pill" href="categories/chips.html">芯片与算力</a>
-  <a class="cat-pill" href="categories/policy.html">政策监管</a>
-  <a class="cat-pill" href="categories/industry.html">产业与融资</a>
-</div>
+  <div class="section-header">
+    <span class="section-header-icon" aria-hidden="true"></span>
+    <h2 class="section-header-title">今日焦点</h2>
+    <span class="section-header-count">10 篇</span>
+  </div>
   <section class="lead-grid" aria-label="今日焦点">
-    <article class="lead-main" data-category="industry">
-      <div class="lead-media">
+    <article class="lead-main" data-category="policy">
+      <a class="lead-media" href="posts/nvidia-huang-senate-hearing.html">
         <img src="images/jensen-huang-ces-2025-laptop.jpg" alt="黄仁勋在 CES 2025 英伟达主题演讲台上，大屏幕展示 RTX 5070 笔记本电脑" width="1600" height="1200">
+      </a>
+      <div class="lead-body">
+        <a class="cat-pill" href="categories/policy.html" data-category="policy">政策监管</a>
+        <h2><a href="posts/nvidia-huang-senate-hearing.html">英伟达首席执行官黄仁勋出席美国参议院银行委员会公开听证会「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」</a></h2>
+        <p class="dek">美国参议院银行、住房和城市事务委员会于 2026 年 12 月 3 日上午 10 时在哈特参议院办公楼 216 号举行题为「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」的公开听证会，英伟达首席执行官黄仁勋到会作证。黄仁勋在开场陈述中说，美国国家安全优先，并称「我相信英伟达不曾向任何被其认为正在或将会把芯片转口到中国的客户出售受限制芯片」。委员会民主党首席成员伊丽莎白·沃伦参议员在开场陈述中指黄仁勋「一再对美国人民撒谎」；在随后的质询中，黄仁勋宣誓后说「我所作的陈述是真实的」，并称「当时我们所做的调查并不认为 Megaspeed 把芯片转口到了中国」。以上均为听证会上的陈述或质询，不是法院判决。</p>
+        <p class="byline">2026-12-03 · 美国参议院银行委员会</p>
       </div>
-      <p class="section">封面</p>
-      <a class="cat-pill" href="categories/industry.html" data-category="industry">产业与融资</a>
-      <h2><a href="posts/nvidia-board-reinstates-huang.html">英伟达宣布董事会已恢复黄仁勋的总裁、首席执行官及董事职务，即时生效；向美国证券交易委员会提交的 8-K 写明，董事会于 2026 年 11 月 22 日作出该项决定；新闻稿称董事会在与黄仁勋一系列讨论和会面后一致投票恢复其职务，并在决策过程中收到美国政府高层意见，据此相信恢复其职务不构成国家安全风险；Colette Kress 将继续担任执行副总裁兼首席财务官，Harvey C. Jones 留任董事会主席</a></h2>
-      <p class="dek">英伟达于 2026 年 11 月 23 日宣布，黄仁勋（Jensen Huang）已即时恢复担任总裁、首席执行官及董事会成员。同日提交的 Form 8-K 写明，最早事项日期为 2026 年 11 月 22 日，董事会于当日作出该项决定；黄仁勋恢复职务后，Colette Kress 将继续担任执行副总裁兼首席财务官。新闻稿称，董事会在与黄仁勋一系列讨论和会面后，对其坦诚及领导能力感到满意，并一致投票恢复其职务；在决策过程中收到美国政府高层意见，并据此相信恢复其职务不构成国家安全风险。董事会主席 Harvey C. Jones 留任；新闻稿并称，针对黄仁勋曾被外国情报活动针对的报道而设立的独立董事调查委员会将继续进行至结束，黄仁勋表示完全支持并承诺配合。</p>
-      <p class="byline">2026-11-23 · NVIDIA / 美国证券交易委员会 8-K</p>
-      <p class="cap">相关图片：英伟达当时的首席执行官黄仁勋 2025 年 1 月在拉斯维加斯 CES 主题演讲上，大屏幕展示的是 RTX 5070 笔记本电脑；不是 2026 年 11 月 23 日宣布恢复职务时的现场。图片来源：Pronoia / <a href="https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_RTX_5070_Laptop_-_Nvidia_Keynote_-_CES_2025_Las_Vegas.jpg">维基共享资源</a>，作者本人作品，以 <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh">CC0 公有领域贡献声明</a> 发布，可自由使用。本站缩小至 1600 像素宽。</p>
+      <p class="cap">相关图片：英伟达首席执行官黄仁勋 2025 年 1 月在拉斯维加斯 CES 主题演讲上，大屏幕展示的是 RTX 5070 笔记本电脑；不是 2026 年 12 月 3 日美国参议院听证会现场。图片来源：Pronoia / <a href="https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_RTX_5070_Laptop_-_Nvidia_Keynote_-_CES_2025_Las_Vegas.jpg">维基共享资源</a>，作者本人作品，以 <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh">CC0 公有领域贡献声明</a> 发布，可自由使用。本站缩小至 1600 像素宽。</p>
     </article>
     <aside class="lead-side" aria-label="次要焦点">
-      <article class="side-story" data-category="research">
-        <img src="images/nci-scientist-laboratory-2005.jpg" alt="美国国家癌症研究所实验室中工作的科研人员" width="800" height="450">
-        <a class="cat-pill" href="categories/research.html" data-category="research">开源与研究</a>
-        <h3><a href="posts/openai-gpt-6-protein-design.html">OpenAI 发布《GPT-6 models demonstrate intrinsic protein-design capabilities》：称 GPT-6 系列模型可仅凭推理与代码设计新的蛋白质结构与氨基酸序列，而无需调用专用生物学模型来生成这些设计；与研究伙伴 Onava 的实验室测试中，基于 GPT-6.2 设计的蛋白质在五个靶点上显示出结合证据，322 个 minibinder 中有 35 个（10.9%）对预定靶点呈结合阳性；文章同时写明，筛选候选物仍依赖专用结构预测模型，尚未证明可在零样本条件下端到端生成全新 minibinder</a></h3>
-        <p class="byline">2026-11-24 · OpenAI</p>
+      <article class="side-story" data-category="models">
+        <a class="side-media" href="posts/google-medgemma-2.html">
+          <img src="images/nci-scientist-laboratory-2005.jpg" alt="美国国家癌症研究所实验室中工作的科研人员" width="800" height="450">
+        </a>
+        <div class="side-body">
+          <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
+          <h3><a href="posts/google-medgemma-2.html">谷歌发布面向医疗人工智能开发者的开放模型 MedGemma 2</a></h3>
+          <p class="byline">2026-12-03 · Google</p>
+        </div>
       </article>
       <article class="side-story" data-category="models">
-        <img src="images/meta-hq-menlo-park.jpg" alt="加利福尼亚门洛帕克 Meta 总部园区入口" width="800" height="450">
-        <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
-        <h3><a href="posts/meta-muse-uk.html">Meta 宣布 Muse 已在英国上线：面向 18 岁及以上用户，可在 iOS、Android、muse.ai 与 WhatsApp 使用，并称未来数月将登上 Meta 人工智能眼镜；由 Meta Superintelligence Labs 的首个模型 Muse Spark 驱动；公司称每个 Muse 在云端拥有独立虚拟电脑，发送邮件或完成购买前需经用户批准，且无法看到密码或支付方式；对大多数需求免费使用，并提供可选订阅</a></h3>
-        <p class="byline">2026-11-23 · Meta</p>
+        <a class="side-media" href="posts/google-gemini-4-live.html">
+          <img src="images/googleplex-outside-2017.jpg" alt="加州山景城谷歌总部 Googleplex 外景" width="800" height="450">
+        </a>
+        <div class="side-body">
+          <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
+          <h3><a href="posts/google-gemini-4-live.html">谷歌宣布推出 Gemini 4 Live 与 Gemini 4 Live Translate</a></h3>
+          <p class="byline">2026-12-02 · Google</p>
+        </div>
       </article>
     </aside>
   </section>
-  <section class="card-section" id="more">
-    <p class="section">更多报道</p>
-    <ul class="card-grid">
-      <li class="card" data-category="research">
-        <a class="card-media" href="posts/openai-searching-distant-planets-astra.html"><img src="images/allen-telescope-array-hat-creek-2022.jpg" alt="加州 Hat Creek 射电天文台艾伦望远镜阵列外观" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/research.html" data-category="research">开源与研究</a>
-          <h3><a href="posts/openai-searching-distant-planets-astra.html">OpenAI 介绍两名业余天文学家用 Codex 与 Astra 在公开望远镜数据中搜寻系外行星迹象：Kevin Bond 用 Codex 检索开普勒望远镜约 10 万颗恒星的观测，Ethan Byrd 用 Astra 分析约 1900 万颗恒星的数据；Bond 的检索标出 200 多个信号，其中包括 10 个此前已确认行星的信号，并给出 KIC 5689121 与 KIC 6691030 两颗恒星上的周期性变暗；SETI Institute 的天文学家独立检索后发现了相同的两个信号；文章写明确认原因可能需要数月乃至数年</a></h3>
-          <p class="byline">2026-11-24 · OpenAI</p>
-        </div>
-      </li>
-      <li class="card" data-category="industry">
-        <a class="card-media" href="posts/amazon-decart-optimization-stack.html"><img src="images/amazon-datacenter.jpg" alt="俄勒冈州 Boardman 的亚马逊数据中心" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/industry.html" data-category="industry">产业与融资</a>
-          <h3><a href="posts/amazon-decart-optimization-stack.html">亚马逊宣布已签署协议，购买 Decart Optimization Stack（DOS）的专有技术，并引进联合创始人 Dean Leitersdorf、Moshe Shalev 与 Orian Leitersdorf 及其人工智能研究与工程团队；公司称该技术将进一步优化推理与自研芯片性能，使更多客户能以更低成本更快地训练和运行模型；自 2025 年起该团队已与亚马逊密切合作，并在 Trainium 上取得性能成果；交易完成仍须满足包括监管批准在内的惯常交割条件</a></h3>
-          <p class="byline">2026-11-23 · Amazon</p>
-        </div>
-      </li>
-      <li class="card" data-category="safety">
-        <a class="card-media" href="posts/openai-cisco-shirudo.html"><img src="images/wikimedia-servers-2015.jpg" alt="维基媒体基金会数据中心里的服务器与光纤线缆" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/safety.html" data-category="safety">安全与治理</a>
-          <h3><a href="posts/openai-cisco-shirudo.html">OpenAI 与思科推出开源运行时 Shirudo：称可帮助运维人员在不必等待补丁或重启的情况下保护正在运行的 Linux 系统；在一项受控测试中，由 Codex 生成的防护（shield）在无需重启的情况下，阻止了对正在运行的 Elasticsearch 服务的 Java4Shell 利用尝试；项目以 BSD 2-Clause 许可开源，其 BPF 程序同时采用 BSD 与 GPL 双重许可</a></h3>
-          <p class="byline">2026-11-23 · OpenAI / Cisco</p>
-        </div>
-      </li>
-      <li class="card" data-category="safety">
-        <a class="card-media" href="posts/openai-pachocki-perplexity-and-intelligence.html"><img src="images/openai-pioneer-building.jpg" alt="旧金山 Pioneer Building 外景" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/safety.html" data-category="safety">安全与治理</a>
-          <h3><a href="posts/openai-pachocki-perplexity-and-intelligence.html">OpenAI 首席科学家 Jakub Pachocki 发表《Perplexity and Intelligence》：主张把困惑度（或等价的交叉熵损失）作为比较各模型开发者并制定共同安全标准的指标；并建议设定以困惑度等测量为依据的共同上限，在理解并监测人工智能行为的能力达到某一具体里程碑（例如开发出思维链监测的后继方法）之前，开发者承诺不越过该上限</a></h3>
-          <p class="byline">2026-11-22 · OpenAI</p>
-        </div>
-      </li>
-      <li class="card" data-category="industry">
-        <a class="card-media" href="posts/anthropic-ipo-roadshow.html"><img src="images/nasdaq-marketsite-2021.jpg" alt="纽约时报广场的 Nasdaq MarketSite 大屏" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/industry.html" data-category="industry">产业与融资</a>
-          <h3><a href="posts/anthropic-ipo-roadshow.html">Anthropic 宣布完成首次公开发行交割：在承销商全额行使期权后，发行合计 1,127,000,000 股 A 类普通股，发行价每股 83.00 美元；公司称发行募集总额约 935 亿美元，其中公司获得约 916 亿美元；并同步向 Advanced Micro Devices、Broadcom、Google、Micron、Microsoft、NVIDIA 与 TSMC Partners, Ltd. 私募出售 313,253,007 股 N 类普通股，私募金额约 260 亿美元；Yahoo Finance 显示该股 11 月 20 日常规交易收于 88.91 美元，较前收 97.17 美元下跌 8.50%</a></h3>
-          <p class="byline">2026-11-20 · Anthropic / 美国证券交易委员会 / Yahoo Finance</p>
-        </div>
-      </li>
-      <li class="card" data-category="models">
-        <a class="card-media" href="posts/thinking-machines-inkling-2-mini.html"><img src="images/macbook-pro-16-m4-pro-2025.jpg" alt="Apple 零售店里展示的银色 16 英寸 MacBook Pro（M4 Pro）" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
-          <h3><a href="posts/thinking-machines-inkling-2-mini.html">Thinking Machines Lab 发布 Inkling 2 Mini：称其为可在笔记本电脑上运行的循环 Transformer 混合专家模型，总参数 264 亿、激活 34 亿，计入循环后每 token 权重激活为 54 亿；显存占用约 20GB；并称在不足 1000 亿总参数的开源权重模型中，DeepSWE v1.1 为 48.2%、Vals Index v2.2 为 46.5%，均居首位；已开放权重，并在 Tinker 提供推理与定制</a></h3>
-          <p class="byline">2026-11-20 · Thinking Machines Lab</p>
-        </div>
-      </li>
-      <li class="card" data-category="industry">
-        <a class="card-media" href="posts/apollo-goldman-spacex-gpu-financing.html"><img src="images/nasa-falcon9-crew6-rollout-2023.jpg" alt="2023 年搭载龙飞船的 SpaceX 猎鹰 9 号火箭在肯尼迪航天中心推出至发射台" width="800" height="450"></a>
-        <div class="card-body">
-          <a class="cat-pill" href="categories/industry.html" data-category="industry">产业与融资</a>
-          <h3><a href="posts/apollo-goldman-spacex-gpu-financing.html">Apollo 与高盛宣布为 SpaceX 完成约 440 亿美元高级及次级票据定价，用于购买 GPU 及相关设备：称将为 SpaceX 地面算力建设交付英伟达下一代 Vera Rubin 芯片，并称这是迄今规模最大的 GPU 融资；租赁安排预计在 2027 年上半年设备交付后开始</a></h3>
-          <p class="byline">2026-11-20 · Apollo / Goldman Sachs</p>
-        </div>
-      </li>
-    </ul>
-  </section>
-  <section id="archive" class="card-section">
-    <p class="section">按月查阅</p>
+  <ul class="card-grid">
+    <li class="card" data-category="models">
+      <a class="card-media" href="posts/openai-dots-plus-worldwide.html"><img src="images/chatgpt-smartphone-laptop-2023.jpg" alt="手机上打开的 ChatGPT 应用与笔记本电脑" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="posts/openai-dots-plus-worldwide.html">OpenAI 将 dots 推向全球 ChatGPT Plus，并扩大至欧洲经济区、英国与瑞士</a></h3>
+        <p class="byline">2026-12-02 · OpenAI</p>
+      </div>
+    </li>
+    <li class="card" data-category="policy">
+      <a class="card-media" href="posts/joint-pqc-statement.html"><img src="images/password-protected-keyboard-2018.jpg" alt="密码锁与键盘示意图" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="posts/joint-pqc-statement.html">亚马逊、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 发表后量子密码迁移联合声明</a></h3>
+        <p class="byline">2026-12-02 · Anthropic 等九家公司</p>
+      </div>
+    </li>
+    <li class="card" data-category="research">
+      <a class="card-media" href="posts/anthropic-finding-logic-bugs.html"><img src="images/wikimedia-servers-2015.jpg" alt="维基媒体基金会数据中心里的服务器与光纤线缆" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/research.html" data-category="research">开源与研究</a>
+        <h3><a href="posts/anthropic-finding-logic-bugs.html">Anthropic 前沿红队发布用大语言模型发现逻辑漏洞的研究，盲测中智能体代码审查复现 21 个历史漏洞中的 11 个</a></h3>
+        <p class="byline">2026-12-02 · Anthropic</p>
+      </div>
+    </li>
+    <li class="card" data-category="models">
+      <a class="card-media" href="posts/amazon-ergo.html"><img src="images/amazon-datacenter.jpg" alt="俄勒冈州 Boardman 的亚马逊数据中心" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="posts/amazon-ergo.html">亚马逊推出开放权重基础模型 Amazon Ergo（1.1 万亿参数，已上线 Bedrock）</a></h3>
+        <p class="byline">2026-12-01 · Amazon Frontier Model Research</p>
+      </div>
+    </li>
+    <li class="card" data-category="chips">
+      <a class="card-media" href="posts/nvidia-kyber-galaxy-spacex.html"><img src="images/nasa-falcon9-crew6-rollout-2023.jpg" alt="2023 年搭载龙飞船的 SpaceX 猎鹰 9 号火箭在肯尼迪航天中心推出至发射台" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/chips.html" data-category="chips">芯片与算力</a>
+        <h3><a href="posts/nvidia-kyber-galaxy-spacex.html">英伟达与 SpaceX 共同设计面向轨道数据中心的 Kyber Galaxy / Vera Rubin NVL72 平台</a></h3>
+        <p class="byline">2026-12-01 · NVIDIA</p>
+      </div>
+    </li>
+    <li class="card" data-category="models">
+      <a class="card-media" href="posts/nvidia-nemotron-4.html"><img src="images/nvidia-hq-santa-clara.jpg" alt="加州圣克拉拉的英伟达总部大楼" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/models.html" data-category="models">模型与产品</a>
+        <h3><a href="posts/nvidia-nemotron-4.html">英伟达在华盛顿哥伦比亚特区 GTC 宣布 Nemotron 4 开放模型家族，Super 计划 2027 年初推出</a></h3>
+        <p class="byline">2026-12-01 · NVIDIA</p>
+      </div>
+    </li>
+    <li class="card" data-category="industry">
+      <a class="card-media" href="posts/openai-aws-reinvent-2026.html"><img src="images/openai-pioneer-building.jpg" alt="旧金山 Pioneer Building 外景" width="800" height="450"></a>
+      <div class="card-body">
+        <a class="cat-pill" href="categories/industry.html" data-category="industry">产业与融资</a>
+        <h3><a href="posts/openai-aws-reinvent-2026.html">OpenAI 与 AWS 在 re:Invent 扩大合作，Daybreak 的 GPT-6 Cyber / Sol / Luna 在 Bedrock 上线</a></h3>
+        <p class="byline">2026-12-01 · OpenAI</p>
+      </div>
+    </li>
+  </ul>
+  <section id="archive">
+    <div class="section-header">
+      <span class="section-header-icon is-green" aria-hidden="true"></span>
+      <h2 class="section-header-title">按月查阅</h2>
+      <span class="section-header-count">5 个月</span>
+    </div>
     <ul class="month-links">
+      <li>
+        <h3><a href="archive/2026-12.html">2026 年 12 月</a></h3>
+        <p class="byline">本月全部报道，按日期排列</p>
+      </li>
       <li>
         <h3><a href="archive/2026-11.html">2026 年 11 月</a></h3>
         <p class="byline">本月全部报道，按日期排列</p>
@@ -146,5 +207,17 @@
   <p class="disclaimer" id="about">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。每篇只转述已核对过的公开报道，并给出原文链接。</p>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="categories/index.html">分类</a>
+      <a href="archive/index.html">月份存档</a>
+      <a href="about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+
 </body>
 </html>

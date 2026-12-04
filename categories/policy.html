@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="../index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月14日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="../index.html">首页</a> <a href="../categories/index.html" class="is-active">分类</a> <a href="../archive/index.html">月份存档</a> <a href="../about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="models.html">模型与产品</a>
+      <a href="safety.html">安全与治理</a>
+      <a href="research.html">开源与研究</a>
+      <a href="chips.html">芯片与算力</a>
+      <a href="policy.html" class="is-active">政策监管</a>
+      <a href="industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="models.html">模型与产品</a>
+      <a class="nav-cat" href="safety.html">安全与治理</a>
+      <a class="nav-cat" href="research.html">开源与研究</a>
+      <a class="nav-cat" href="chips.html">芯片与算力</a>
+      <a class="nav-cat" href="policy.html" class="is-active">政策监管</a>
+      <a class="nav-cat" href="industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="page-head cat-list">
   <div class="crumb-row">
     <a class="crumb" href="../index.html">首页</a>
@@ -43,8 +63,56 @@
   </div>
   <p class="section">分类</p>
   <h1>政策监管</h1>
-  <p class="dek">共 32 篇，按日期从新到旧。</p>
+  <p class="dek">共 36 篇，按日期从新到旧。</p>
   <ul class="index-list">
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/jensen-huang-ces-2025-laptop.jpg" alt="黄仁勋在 CES 2025 英伟达主题演讲台上，大屏幕展示 RTX 5070 笔记本电脑" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/nvidia-huang-senate-hearing.html">英伟达首席执行官黄仁勋于 2026 年 12 月 3 日出席美国参议院银行、住房和城市事务委员会公开听证会「Protecting America’s AI Advantage: Oversight of U.S. Export Controls」（哈特参议院办公楼 216 号，上午 10 时）：黄仁勋在开场陈述中说，美国国家安全优先，并称「我相信英伟达不曾向任何被其认为正在或将会把芯片转口到中国的客户出售受限制芯片」；民主党首席成员伊丽莎白·沃伦参议员在开场陈述中指黄仁勋「一再对美国人民撒谎」，并就其此前关于芯片分流的公开表态追问；黄仁勋在宣誓作证时说「我所作的陈述是真实的」，并称「当时我们所做的调查并不认为 Megaspeed 把芯片转口到了中国」</a></h3>
+        <p class="byline">2026-12-03 · 美国参议院银行委员会</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/password-protected-keyboard-2018.jpg" alt="密码锁与键盘示意图" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/joint-pqc-statement.html">亚马逊、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI 与 Oracle 发表联合声明，表示强烈支持美国政府关于尽快迁移至美国国家标准与技术研究院（NIST）后量子密码（PQC）标准算法的指导，并称正在协助各组织与政府在互联网上实施这一转变</a></h3>
+        <p class="byline">2026-12-02 · Anthropic 等九家公司</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/nasa-falcon9-crew6-rollout-2023.jpg" alt="2023 年搭载龙飞船的 SpaceX 猎鹰 9 号火箭在肯尼迪航天中心推出至发射台" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/fcc-spacex-starmind-authorization.html">美国联邦通信委员会发布新闻稿：授予 SpaceX（Space Exploration Holdings, LLC）美国历史上首个轨道数据中心星座授权，可部署 100 万个轨道计算模块（星座名 Starmind），用以在轨道上处理大量数据供地球使用；授权令编号 DA-26-1273，于 2026 年 11 月 25 日通过、发布；新闻稿称该系统符合委员会轨道碎片规则，并允许以 18.8–19.3 GHz 下行、28.6–29.1 GHz 上行频段的射频通信作为星间光链路备份；委员会主席 Brendan Carr 发表了声明，并称仍在审查其他轨道数据中心申请</a></h3>
+        <p class="byline">2026-11-25 · 美国联邦通信委员会</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/openai-pioneer-building.jpg" alt="旧金山 Pioneer Building 外景" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/openai-apple-countersuit.html">公开法院档案显示，在苹果公司诉 Chang Liu、Tang Yew Tan、OpenAI 与 io Products 一案（加利福尼亚北区联邦地区法院，案件号 5:26-cv-07078-EJD）中，OpenAI Group PBC、io Products, LLC、Chang Liu 与 Tang Yew Tan 于 2026 年 11 月 27 日提交《DEFENDANTS’ COUNTERCLAIMS AND ANSWER》（文件编号 217）：反诉称一名被写作 Employee X 的人士把含有 OpenAI 商业秘密的文件带走后返回苹果，并在苹果要求下向其高层通报未发布产品路线图；同时指苹果以强迫和威胁等手段阻碍 OpenAI 获取关键制造服务与人才；9to5Mac 引述苹果声明称，反诉是企图转移对苹果原诉实质的注意，且 OpenAI 已被下令停止使用苹果机密信息</a></h3>
+        <p class="byline">2026-11-27 · 美国加州北区联邦地区法院 / CourtListener / 9to5Mac</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/googleplex-outside-2017.jpg" alt="加州山景城谷歌总部 Googleplex 外景" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/google-search-history-ai-training-opt-out.html">谷歌宣布为 Search Services History（搜索服务记录）推出新的模型训练控制：用户可以保持搜索服务记录处于开启状态，同时选择退出，不将今后在搜索服务（包括 Google 搜索、地图和 Shopping）中的活动用于训练生成式人工智能模型；该设置将在未来数月内向全球逐步推出</a></h3>
+        <p class="byline">2026-11-30 · Google</p>
+      </div>
+    </li>
+    <li class="has-thumb" data-category="policy">
+      <img src="../images/nvidia-hq-santa-clara.jpg" alt="加州圣克拉拉的英伟达总部大楼" width="220" height="150">
+      <div>
+        <a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a>
+        <h3><a href="../posts/nvidia-export-controls-fleet-intelligence.html">英伟达宣布扩大国家安全与出口管制合规计划：将要求美国以外的 neocloud 提供商使用 Fleet Intelligence，以便客户核验产品身份与位置、供美国商务部工业与安全局审计；该工具于 2025 年推出，目前覆盖现场逾 10 万颗数据中心 GPU；公司并将在全球实施商务部新的远程访问规则，新设向首席执行官和董事会汇报的首席合规官（正在评估外部人选），首席安全官改为直接向首席执行官汇报，并新增向首席执行官汇报的全球情报/国家安全副总裁</a></h3>
+        <p class="byline">2026-11-30 · NVIDIA</p>
+      </div>
+    </li>
     <li class="has-thumb" data-category="policy">
       <img src="../images/sf-downtown-skyline.jpg" alt="旧金山市中心天际线" width="220" height="150">
       <div>
@@ -309,5 +377,16 @@
   <p class="foot"><a href="index.html">返回全部分类</a></p>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>
