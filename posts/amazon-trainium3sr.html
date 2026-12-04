@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>亚马逊宣布推出 Trainium3SR 推理系统：将 Trainium3 与一款新的基于 SRAM 的芯片搭配，由 Trainium3 负责预填充、新芯片负责逐 token 解码；新闻稿称，与同期发布的开放权重模型 Ergo 搭配时，仅用 Trainium3 输出速度超过每秒 400 个 token，两款芯片一起可达每秒 2,200 个输出 token，约为其标准速度的近 5 倍；Trainium3SR 即日起有限预览。文中同时称，原定目标至少为 Trainium3 算力 6 倍、内存带宽 4 倍的 Trainium4，现跟踪为算力 10 倍、内存带宽 5 倍、内存容量 2 倍，并计划于 2027 年下半年上市 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="chips">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/chips.html">芯片与算力</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/chips.html" data-category="chips">芯片与算力</a>
+  </div>
+<h1>亚马逊宣布推出 Trainium3SR 推理系统：将 Trainium3 与一款新的基于 SRAM 的芯片搭配，由 Trainium3 负责预填充、新芯片负责逐 token 解码；新闻稿称，与同期发布的开放权重模型 Ergo 搭配时，仅用 Trainium3 输出速度超过每秒 400 个 token，两款芯片一起可达每秒 2,200 个输出 token，约为其标准速度的近 5 倍；Trainium3SR 即日起有限预览。文中同时称，原定目标至少为 Trainium3 算力 6 倍、内存带宽 4 倍的 Trainium4，现跟踪为算力 10 倍、内存带宽 5 倍、内存容量 2 倍，并计划于 2027 年下半年上市</h1>
+  <p class="byline">2026-12-01 · Amazon</p>
+  <figure class="figure">
+    <img src="../images/silicon-wafer-450mm.jpg" alt="半导体分析师手持一片 450 毫米硅晶圆" width="1600" height="1067">
+    <figcaption>相关图片：半导体分析师 Dan Hutcheson 手持一片 450 毫米硅晶圆（2012 年拍摄），不是 Trainium3、Trainium3SR 或 Trainium4 的产品照片，也不是本次发布会现场。图片来源：Intel Free Press / Flickr / <a href="https://commons.wikimedia.org/wiki/File:Dan_Hutcheson,_semiconductor_industry_analyst_and_CEO_of_VLSI_Research_holds_up_a_450mm_silicon_wafer.jpg">维基共享资源</a>，<a href="https://creativecommons.org/licenses/by/2.0/deed.zh">CC BY 2.0</a>。本站缩小至 1600 像素宽。</figcaption>
+  </figure>
+  <div class="body">
+<p>亚马逊于 2026 年 12 月 1 日在 About Amazon 发表由 Amazon Staff 署名的文章，宣布推出 Trainium3SR，同时介绍 Trainium、Graviton 与 Nitro 方面的进展。文章的要点写明：Trainium3SR 将 Trainium3 与一款新的基于 SRAM 的芯片搭配，以加快人工智能推理；在 Trainium3 与 Trainium3SR 上，同期发布的 Ergo 模型可生成每秒最高 2,200 个输出 token，约为 Ergo 已称行业领先的标准速度的近 5 倍；Trainium4 相对 Trainium3 可提供 10 倍算力；并推出六款新的 Graviton5 实例与 Nitro v7。</p>
+<p>在介绍 Trainium3SR 时，文章把推理分为两个阶段：预填充（prefill）需读取全部提示并建立工作记忆，计算密集，适合 Trainium3 的高算力；解码（decode）则逐 token 生成回复，每生成一个新 token 都要从内存读取模型权重，速度取决于数据搬运。文章称，即便最快的高带宽内存（HBM）也会限制生成速度，而片上静态随机存取存储器（SRAM）在很大程度上消除了这一瓶颈。因此 Trainium3SR 让 Trainium3 负责预填充，新的 SRAM 芯片接手解码，并在同一套推理栈中运行：两颗芯片、一套高速横向扩展网络，以及把它连接起来的同一套软件开发工具包（SDK）。</p>
+<blockquote class="pull">在 Trainium3 与 Trainium3SR 上，Ergo 可达每秒 2,200 个输出 token，约为其标准速度的近 5 倍。</blockquote>
+<p>文章称，仅用 Trainium3 时，Ergo 的输出速度超过每秒 400 个 token，而能力相近的模型通常不到这一速度的一半；两款芯片一起使用时可达每秒最高 2,200 个输出 token。Trainium3SR 即日起有限预览，未来数月将增加更多容量；亚马逊并称将逐步优化 Amazon Bedrock 中的更多模型（包括合作伙伴的模型）以在 Trainium3SR 上运行。以上速度对比为该公司公布。</p>
+<p>关于下一代芯片，文章称 2025 年 12 月宣布 Trainium4 时，目标是至少达到 Trainium3 的 6 倍算力与 4 倍内存带宽；现在的跟踪目标是 10 倍算力、5 倍内存带宽和 2 倍内存容量，并计划于 2027 年下半年上市。文中还提到一种名为 Computed Permutation Trellis Coding（CPTC）的新量化技术，称在亚马逊测试中把 KV cache 缩小了 3.5 倍并保持模型质量。文章并称，其定制芯片组合在 2026 年第二季度的年化收入已超过 250 亿美元，第三季度仍保持同比三位数增长；Trainium 支撑 Amazon Bedrock 上的大部分流量，近 80% 的财富 100 强公司已通过 Bedrock 使用 Trainium；Anthropic 的 Claude 模型运行在逾 100 万颗 Trainium2 上，OpenAI 已承诺自 2027 年起使用 2 吉瓦的 Trainium 容量。这些均为亚马逊文中的自行陈述。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip">About Amazon：Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advancements（2026-12-01，Amazon Staff）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。Trainium3SR 的分工与预览状态、Ergo 的速度数字、Trainium4 的跟踪目标与上市窗口，以及收入、客户和合作方容量等陈述，均转述 12 月 1 日 About Amazon 署名文章，本站未独立测速或核实收入与客户数字。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>

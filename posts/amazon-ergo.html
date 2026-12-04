@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>亚马逊 Frontier Model Research 发布完全开放权重模型 Amazon Ergo：称其为面向企业代理与软件工程的代理式推理模型，采用混合专家架构，总参数 1.1 万亿、每个 token 仅使用 550 亿活跃参数，上下文窗口为 100 万 token、最大输出 12.8 万 token；公司称在其报告的七项编程基准上居美国开放权重模型第一，并在 Amazon Bedrock 上以每百万输入 token 1 美元、输出 3 美元计费，标准输出速度超过每秒 400 个 token；权重按 Amazon Ergo Open-Weights License 免费提供，可用 SGLang 或 vLLM 自行部署 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="models">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/models.html">模型与产品</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a>
+  </div>
+<h1>亚马逊 Frontier Model Research 发布完全开放权重模型 Amazon Ergo：称其为面向企业代理与软件工程的代理式推理模型，采用混合专家架构，总参数 1.1 万亿、每个 token 仅使用 550 亿活跃参数，上下文窗口为 100 万 token、最大输出 12.8 万 token；公司称在其报告的七项编程基准上居美国开放权重模型第一，并在 Amazon Bedrock 上以每百万输入 token 1 美元、输出 3 美元计费，标准输出速度超过每秒 400 个 token；权重按 Amazon Ergo Open-Weights License 免费提供，可用 SGLang 或 vLLM 自行部署</h1>
+  <p class="byline">2026-12-01 · Amazon Frontier Model Research</p>
+  <figure class="figure">
+    <img src="../images/amazon-datacenter.jpg" alt="俄勒冈州 Boardman 的亚马逊数据中心" width="1600" height="1067">
+    <figcaption>相关图片：俄勒冈州 Boardman 的亚马逊数据中心（2013 年拍摄），不是 Amazon Ergo 的模型界面、权重文件或本次发布会现场。图片来源：Visitor7 / <a href="https://commons.wikimedia.org/wiki/File:Amazon_Datacenter.jpg">维基共享资源</a>，以 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 授权，可署名转载。本站缩小至 1600 像素宽，缩小后的副本仍为 CC BY-SA 3.0。</figcaption>
+  </figure>
+  <div class="body">
+<p>亚马逊 Frontier Model Research（FMR）于 2026 年 12 月 1 日在 About Amazon 发表《Introducing Amazon Ergo》，宣布推出 Amazon Ergo，并称其为面向企业代理与软件开发工作的代理式推理模型，同时作为完全开放权重（fully open-weights）模型发布。文章写道，客户曾表示开放权重可让他们控制人工智能，无论是在自有硬件上运行，还是用自有数据做定制。</p>
+<p>在“Architecture”一节，文章称 Ergo 是混合专家（mixture-of-experts）Transformer：每个 token 只经过网络的一小部分，因此模型总参数为 1.1 万亿，但每个 token 仅使用其中 550 亿；上下文窗口为 100 万 token，最大输出为 12.8 万 token。文章称，支撑 Ergo 的基础设施从零建起用了 11 个月；预训练在 AWS 上的大型 GPU 集群完成，后训练使用包括 Trainium 在内的多种加速器；预训练基础设施具备容错且按位确定（bitwise deterministic），预训练全程 goodput 达 96%。</p>
+<blockquote class="pull">每个 token 只经过网络的一小部分，因此模型总参数为 1.1 万亿，但每个 token 仅使用其中 550 亿。</blockquote>
+<p>基准方面，文章称 Ergo 在其报告的七项编程基准上居美国开放权重模型第一，在所比较的全部开放权重模型中居第一或第二。文中给出的公司自行或标注为独立公开榜的数字包括：DeepSWE pass@1 为 74.2%（其图表中列第二，Kimi K3.1 Pro 为 77.9%），并被标注为美国开放权重第一；FrontierSWE v2 为 31.5%，标注为开放权重第一；内部 FMR-Bench 的 AI SWE pass@1 为 65.4，为所列开放权重模型中最高，但仍低于文中作为对照的闭源当前代模型 Opus 5.5（85.3）与 GPT-6 Astra（80.8）。文章称，在来自亚马逊各业务、且训练数据中未包含的留出任务上，Ergo 超过其所测试的全部开放权重模型，以及上一代专有模型 GPT-5.5 与 Opus 4.8。在 AI SWE 上，文章称 Ergo 平均每项任务 14.3 分钟、1.41 美元，比 Kimi K3.1 Pro 快 50%，成本约低 10%。以上数字均为该公司公布，本站未独立复现。</p>
+<p>在 Amazon Bedrock 上，文章列出的价格为每百万输入 token 1 美元、缓存输入 0.03 美元、输出 3 美元，输出速度超过每秒 400 个 token，并称零数据保留：亚马逊不存储提示或输出，也不用其训练模型；Ergo 运行在 AWS Nitro System 上，无操作员访问。开放权重可用 SGLang 或 vLLM 在自有硬件上运行，并写明二者在发布当日即获支持；也可在 Claude Code、Codex、OpenCode 与 Kiro 中使用，以及在 Amazon SageMaker AI 上微调与托管。文章还称，Ergo 可在 Trainium3SR 上以“Turbo mode”运行，输出速度达每秒 2,200 个 token，约为其标准速度的近 5 倍；该模式为有限预览，定价稍后再公布。</p>
+<p>许可证方面，文章称权重按 Amazon Ergo Open-Weights License 提供，免费；可运行、微调、修改、再分发，并用于商业产品，但须遵守可接受使用政策。文章同时写明：自行微调或自托管的客户须自行评估并保障其部署。安全部分称发布前在有害内容、代理行为和隐私等方面做了评估，并与专业机构按亚马逊 Frontier Model Safety Framework 评估，包括进攻性网络行动、CBRN、失控与有害操纵等；详情指向 Ergo 的 AI Service Card 与即将发布的 Frontier Model Safety Report。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://www.aboutamazon.com/amazon-ergo">About Amazon：Introducing Amazon Ergo（2026-12-01，Amazon Frontier Model Research）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。架构参数、基准数字、价格与速度、许可条款及安全评估陈述，均转述 12 月 1 日 About Amazon 署名文章。基准与留出任务结果为该公司公布，本站未独立复现或审计训练数据是否留出。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
