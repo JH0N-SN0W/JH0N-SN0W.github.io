@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月25日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="index.html">首页</a> <a href="categories/index.html">分类</a> <a href="archive/index.html">月份存档</a> <a href="about.html" class="is-active">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="categories/models.html">模型与产品</a>
+      <a href="categories/safety.html">安全与治理</a>
+      <a href="categories/research.html">开源与研究</a>
+      <a href="categories/chips.html">芯片与算力</a>
+      <a href="categories/policy.html">政策监管</a>
+      <a href="categories/industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="index.html">首页</a>
+        <a href="archive/index.html">月份存档</a>
+        <a href="about.html" class="is-active">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="index.html">首页</a>
+          <a href="archive/index.html">月份存档</a>
+          <a href="about.html" class="is-active">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="article page-head">
   <div class="crumb-row">
     <a class="crumb" href="index.html">首页</a>
@@ -35,9 +55,20 @@
   <h1>关于本站</h1>
   <div class="body">
     <p>这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。每篇只转述已核对过的公开报道，并给出原文链接。</p>
-    <p>版面采用杂志风纸色与红色强调，按主题分为模型与产品、安全与治理、开源与研究、芯片与算力、政策监管、产业与融资六类，便于查阅。</p>
+    <p>版面采用冷白底与木质暖橙强调的极简排版，按主题分为模型与产品、安全与治理、开源与研究、芯片与算力、政策监管、产业与融资六类，便于查阅。</p>
   </div>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="index.html">首页</a>
+      <a href="categories/index.html">分类</a>
+      <a href="archive/index.html">月份存档</a>
+      <a href="about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>

@@ -7,24 +7,44 @@
   <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-  <div class="site-top">
-    <div class="toprule"></div>
-    <div class="wrap">
-      <header class="mast">
-        <div class="mast-inner">
-          <div class="brand">
-            <p class="kicker">摘记 · 不是官方媒体</p>
-            <h1><a href="../index.html">Altaimobi今日早报</a></h1>
-            <p class="dateline">2026年11月25日</p>
-          </div>
-      <nav class="nav" aria-label="主导航">
-        <a href="../index.html">首页</a> <a href="../categories/index.html">分类</a> <a href="index.html" class="is-active">月份存档</a> <a href="../about.html">关于</a>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
       </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="index.html" class="is-active">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="index.html" class="is-active">月份存档</a>
+          <a href="../about.html">关于</a>
         </div>
-      </header>
+      </nav>
     </div>
-  </div>
-  <div class="wrap">
+  </header>
+<div class="wrap">
 <main class="article page-head">
   <div class="crumb-row">
     <a class="crumb" href="../index.html">首页</a>
@@ -37,6 +57,16 @@
   <h1>十一月报道</h1>
   <p>只收录核对过原文、并配有可合法转载照片的稿件。按日期从新到旧。首页还会保留仍有热度的近几天旧稿。</p>
   <ul class="index-list">
+<li class="no-thumb" data-category="safety"><div><a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a><h3><a href="../posts/openai-people-must-remain-in-control.html">OpenAI 发表由 Sam Altman、Greg Brockman 与公司署名的文章《People must remain in control of the future》：提出应就超级智能相对人类的聪明程度设定可随安全、安保与对齐技术信心演进而调整的限度，并主张在跨越连续能力门槛前须证明已有足够保障措施；文中称 9 月曾暂停其当时最强模型的训练与评估以开展安全与安保工作，并决定公布其 perplexity 进展以便建立共同的能力衡量；文章写道，宁愿永不建造超级智能，也不愿以放弃人类对自身未来控制权的方式建造它</a></h3><p class="byline">2026-11-30 · OpenAI / Sam Altman / Greg Brockman</p></div></li>
+<li class="no-thumb" data-category="safety"><div><a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a><h3><a href="../posts/anthropic-amodei-pace-frontier-part-2.html">Anthropic 首席执行官 Dario Amodei 发表《We Must Pace the Frontier, Part 2》：提出前沿人工智能立法的五项原则，并称公司已将下一代模型的预训练从 11 月推迟至少六周至 1 月，主要为改进模型权重安保与对齐质量；文章写明此次推迟并非由于已发生或可信的安全事件，若 1 月前对安全与安保进展不满意将延长推迟；近几个月已把数十名主要来自强化学习、预训练与推理团队的技术员工调往对齐、安全、监测与防护项目，并正在再调动逾 100 人</a></h3><p class="byline">2026-11-30 · Dario Amodei</p></div></li>
+<li class="no-thumb" data-category="policy"><div><a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a><h3><a href="../posts/nvidia-export-controls-fleet-intelligence.html">英伟达宣布扩大国家安全与出口管制合规计划：将要求美国以外的 neocloud 提供商使用 Fleet Intelligence，以便客户核验产品身份与位置、供美国商务部工业与安全局审计；该工具于 2025 年推出，目前覆盖现场逾 10 万颗数据中心 GPU；公司并将在全球实施商务部新的远程访问规则，新设向首席执行官和董事会汇报的首席合规官（正在评估外部人选），首席安全官改为直接向首席执行官汇报，并新增向首席执行官汇报的全球情报/国家安全副总裁</a></h3><p class="byline">2026-11-30 · NVIDIA</p></div></li>
+<li class="no-thumb" data-category="models"><div><a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a><h3><a href="../posts/apple-siri-ai-news-publishers.html">苹果宣布与多家新闻机构达成商业合作，以便在 Siri AI 的回答中提供新闻内容：称将把选定出版物的既往与实时报道纳入 Siri AI 的广域世界知识回答，并在回答中附上来源链接；首批参与者包括美联社、The Atlantic、澳大利亚广播公司、BBC、CNN、卫报、华盛顿邮报、今日美国等，还将有更多出版机构加入；Siri AI 目前为测试版，在 iOS 27.2 等系统上提供英语、法语、日语、韩语、葡萄牙语和西班牙语，未满 13 岁用户不可使用，且目前在欧盟的 iOS、iPadOS 与 watchOS 上不可用</a></h3><p class="byline">2026-11-30 · Apple</p></div></li>
+<li class="no-thumb" data-category="safety"><div><a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a><h3><a href="../posts/anthropic-edk2-cve-2026-97631.html">Anthropic 前沿红队发布研究报告：称在 9 月初使用未发布的内部研究模型分析开源服务器固件项目 EDK II 的网络代码，发现远程代码执行漏洞 CVE-2026-97631；该漏洞存在于 TianoCore EDK II 网络启动驱动中，可追溯至 2008 年 4 月，TianoCore 按 CVSS 4.0 评为 9.5/10；团队在受控实验室复现并确认可执行代码，Claude 编写的补丁经团队验证后提交维护者，精炼版本于 10 月 15 日合入参考代码；文章称谷歌团队几乎同时独立发现同一漏洞，双方随后协作披露</a></h3><p class="byline">2026-11-30 · Anthropic</p></div></li>
+<li class="no-thumb" data-category="policy"><div><a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a><h3><a href="../posts/google-search-history-ai-training-opt-out.html">谷歌宣布为 Search Services History（搜索服务记录）推出新的模型训练控制：用户可以保持搜索服务记录处于开启状态，同时选择退出，不将今后在搜索服务（包括 Google 搜索、地图和 Shopping）中的活动用于训练生成式人工智能模型；该设置将在未来数月内向全球逐步推出</a></h3><p class="byline">2026-11-30 · Google</p></div></li>
+<li class="no-thumb" data-category="models"><div><a class="cat-pill" href="../categories/models.html" data-category="models">模型与产品</a><h3><a href="../posts/aws-quick-docs-sheets-slides.html">亚马逊云科技（AWS）宣布 AWS Quick 更新：推出面向人与代理共同工作的 AI 原生办公工具 Quick Docs、Quick Sheets 与 Quick Slides；Quick Docs 将于 12 月起向客户提供预览，其背后技术已有逾 15 万名亚马逊员工每月使用，Quick Sheets 与 Quick Slides 将于 2027 年 1 月提供预览；同时推出覆盖汽车、金融、法律、生命科学、油气、电力公用与电信七个行业的目录（即日起预览）；并称计划在 2027 年与惠普合作，在部分 HP AI PC 上提供带混合推理的 Quick</a></h3><p class="byline">2026-11-30 · Amazon / AWS</p></div></li>
+<li class="no-thumb" data-category="chips"><div><a class="cat-pill" href="../categories/chips.html" data-category="chips">芯片与算力</a><h3><a href="../posts/nvidia-israel-ai-factories.html">英伟达宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 在以色列大规模建设人工智能基础设施：合共将部署逾 20 万颗 NVIDIA GPU，并配套 Grace 与 Vera CPU、Quantum-X800 InfiniBand 与 Spectrum-X 以太网等，相关 AI 工厂将分阶段在 2030 年前投入运行；新闻稿称将采用 NVIDIA DSX 全栈平台以及 Blackwell、Vera Rubin 等；其中 SDS AI 将先增加 30,240 颗 Rubin GPU 以满足 2027 年需求，并计划分阶段扩展至 10 万颗 GPU，预计 2029 年前上线</a></h3><p class="byline">2026-11-30 · NVIDIA</p></div></li>
+<li class="no-thumb" data-category="policy"><div><a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a><h3><a href="../posts/openai-apple-countersuit.html">公开法院档案显示，在苹果公司诉 Chang Liu、Tang Yew Tan、OpenAI 与 io Products 一案（加利福尼亚北区联邦地区法院，案件号 5:26-cv-07078-EJD）中，OpenAI Group PBC、io Products, LLC、Chang Liu 与 Tang Yew Tan 于 2026 年 11 月 27 日提交《DEFENDANTS’ COUNTERCLAIMS AND ANSWER》（文件编号 217）：反诉称一名被写作 Employee X 的人士把含有 OpenAI 商业秘密的文件带走后返回苹果，并在苹果要求下向其高层通报未发布产品路线图；同时指苹果以强迫和威胁等手段阻碍 OpenAI 获取关键制造服务与人才；9to5Mac 引述苹果声明称，反诉是企图转移对苹果原诉实质的注意，且 OpenAI 已被下令停止使用苹果机密信息</a></h3><p class="byline">2026-11-27 · 美国加州北区联邦地区法院 / CourtListener / 9to5Mac</p></div></li>
+<li class="no-thumb" data-category="policy"><div><a class="cat-pill" href="../categories/policy.html" data-category="policy">政策监管</a><h3><a href="../posts/fcc-spacex-starmind-authorization.html">美国联邦通信委员会发布新闻稿：授予 SpaceX（Space Exploration Holdings, LLC）美国历史上首个轨道数据中心星座授权，可部署 100 万个轨道计算模块（星座名 Starmind），用以在轨道上处理大量数据供地球使用；授权令编号 DA-26-1273，于 2026 年 11 月 25 日通过、发布；新闻稿称该系统符合委员会轨道碎片规则，并允许以 18.8–19.3 GHz 下行、28.6–29.1 GHz 上行频段的射频通信作为星间光链路备份；委员会主席 Brendan Carr 发表了声明，并称仍在审查其他轨道数据中心申请</a></h3><p class="byline">2026-11-25 · 美国联邦通信委员会</p></div></li>
 <li class="no-thumb" data-category="research"><div><a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a><h3><a href="../posts/openai-gpt-6-protein-design.html">OpenAI 发布《GPT-6 models demonstrate intrinsic protein-design capabilities》：称 GPT-6 系列模型可仅凭推理与代码设计新的蛋白质结构与氨基酸序列，而无需调用专用生物学模型来生成这些设计；与研究伙伴 Onava 的实验室测试中，基于 GPT-6.2 设计的蛋白质在五个靶点上显示出结合证据，322 个 minibinder 中有 35 个（10.9%）对预定靶点呈结合阳性；文章同时写明，筛选候选物仍依赖专用结构预测模型，尚未证明可在零样本条件下端到端生成全新 minibinder</a></h3><p class="byline">2026-11-24 · OpenAI</p></div></li>
 <li class="no-thumb" data-category="research"><div><a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a><h3><a href="../posts/openai-searching-distant-planets-astra.html">OpenAI 介绍两名业余天文学家用 Codex 与 Astra 在公开望远镜数据中搜寻系外行星迹象：Kevin Bond 用 Codex 检索开普勒望远镜约 10 万颗恒星的观测，Ethan Byrd 用 Astra 分析约 1900 万颗恒星的数据；Bond 的检索标出 200 多个信号，其中包括 10 个此前已确认行星的信号，并给出 KIC 5689121 与 KIC 6691030 两颗恒星上的周期性变暗；SETI Institute 的天文学家独立检索后发现了相同的两个信号；文章写明确认原因可能需要数月乃至数年</a></h3><p class="byline">2026-11-24 · OpenAI</p></div></li>
 
@@ -133,5 +163,16 @@
   </ul>
 </main>
   </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
 </body>
 </html>
