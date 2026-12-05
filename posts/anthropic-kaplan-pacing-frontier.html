@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic 联合创始人兼首席科学家 Jared Kaplan 发表《Measuring model capabilities for pacing the frontier》：公布公司预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 上月关于以损失等指标约束前沿节奏的提议，并称今年发布的多数 Claude 模型（包括一些推动了能力前沿的模型）训练算力低于 1e26 次浮点运算 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="research">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/research.html">开源与研究</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a>
+  </div>
+<h1>Anthropic 联合创始人兼首席科学家 Jared Kaplan 发表《Measuring model capabilities for pacing the frontier》：公布公司预训练损失曲线，回应 OpenAI 首席科学家 Jakub Pachocki 上月关于以损失等指标约束前沿节奏的提议，并称今年发布的多数 Claude 模型（包括一些推动了能力前沿的模型）训练算力低于 1e26 次浮点运算</h1>
+  <p class="byline">2026-12-04 · Anthropic</p>
+  <figure class="figure">
+    <img src="../images/sf-downtown-skyline.jpg" alt="旧金山市中心天际线" width="1600" height="1200">
+    <figcaption>相关图片：旧金山市中心天际线（自 Coit Tower 南望），用于示意 Anthropic 所在城市，不是该研究文章中的损失曲线图或实验室现场。图片来源：GyozaDumpling / <a href="https://commons.wikimedia.org/wiki/File:The_skyline_of_downtown_San_Francisco.jpg">维基共享资源</a>，以 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh">CC BY-SA 4.0</a> 授权，可署名转载。本站缩小至 1600 像素宽。</figcaption>
+  </figure>
+  <div class="body">
+<p>Anthropic 于 2026 年 12 月 4 日在研究站点发表由联合创始人兼首席科学家 Jared Kaplan 署名的文章《Measuring model capabilities for pacing the frontier》。文章开头写道，OpenAI 首席科学家 Jakub Pachocki 上月公布了该公司可追溯至 GPT-3.5 的预训练损失随时间变化趋势，并提议各实验室可各自采用基于损失和其他测量的「共同限度」，在理解与监测人工智能行为的能力达到特定里程碑之前，承诺不越过该限度。Kaplan 写道，实验室很少分享这类数据，认为该文是有价值的贡献，并「以同样的方式回应」，在文中公布了 Anthropic 的预训练损失曲线。</p>
+<blockquote class="pull">To provide one data point, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run).</blockquote>
+<p>文章强调，鉴于对齐方面的不确定性，必须避免在没有人类监督的情况下出现递归式自我改进。Kaplan 写道，预训练损失（常以「困惑度」表示）衡量的是原始预训练大语言模型压缩文本信息的能力，它并不取决于训练的第二阶段——强化学习（RL）；而 RL 阶段会教导模型解决科学问题、编写代码，并成为有帮助、诚实且无害的助手。他认为损失是出色的研究工具，例如可用于预测模型在预训练之后的强度，但若将其作为限度的基础，则有三项缺点：损失遗漏了使模型变得强大的许多因素——大规模强化学习到来后，以 Epoch Capabilities Index（ECI）等指标衡量的能力大幅提升，损失却几乎没有变化；它容易被博弈或出现古德哈特效应，实验室可以在不削弱最终模型的情况下让损失看起来更差；若只限制预训练损失，会激励实验室转而扩大强化学习，而「那可能是一条更危险的路径」。</p>
+<p>文章同时认为，损失仍远优于以总训练计算量作为能力指标，因为算法进步迅速，并在过去几年主导了模型能力的增长。作为数据点，Kaplan 称：Anthropic 今年发布的多数 Claude 模型，包括一些推动了能力前沿的模型，训练算力低于 1e26 次浮点运算（FLOPs），在许多情况下还要低得多。他还写道，人工智能研发生产率的提高，甚至可能使一个对内部进展速度没有限制的模型开发者，在不以超过 1e26 FLOPs 训练模型的情况下仍保持在前沿；同时又补充，计算仍然可能是人工智能研发最重要的资源之一。</p>
+<p>在曲线比较上，文章提醒：两家实验室在各自代码库中测量损失，标度不可直接比较，但形态可以比较。与综合多项基准的总能力度量（如 ECI，或 Anthropic 内部版本 AECI）对照后，文章称两家实验室已发布的最强模型在 AECI 上彼此差距约在 10 分以内，并以此作为「仅损失并不能决定能力」的早期迹象。文中举例：Claude 3.5、3.6 与 3.7 Sonnet 的预训练损失几乎相同，但 AECI 分数分别为 130、133 和 140。文章也注明，Claude 模型按内部最佳设置测试，OpenAI 模型数据来自公开设置，两条曲线并非同等口径。</p>
+<p>在题为「Our proposal」的部分，Kaplan 认为 Pachocki 的提议若采用不同指标可能更有效，并主张除预训练损失外，还应追踪多项与能力和风险相关的度量：训练后的总体能力（如 ECI）；模型是否能够规避监测（以内部规避评估衡量）；以及人工智能在多大程度上加快了人工智能研究、人类在多大程度上仍处于回路之中——他称后者更难用评估或指标追踪，但「可能是最需要限制的事情」。文章赞同递归式自我改进可能导致能力进展出现危险的阶跃变化，并称损失度量会记录这一点，但若只把节奏卡在预训练损失上，开发者可能把努力转向强化学习或其他方向。文中还提到，Dario Amodei 近期文章中关于公司在训练后的设定天数内不将推进前沿的内部模型用于能力研发的提议，是放缓这一循环的一种有前景的方式，但并不能取代良好的度量。Kaplan 全文以感谢 Pachocki 与 OpenAI 推进有关约束前沿的讨论作结。以上损失、算力和 AECI 数字均为该文陈述，本站未独立复现其曲线或基准。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic：Measuring model capabilities for pacing the frontier（2026-12-04，Jared Kaplan）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。预训练损失曲线、1e26 FLOPs 数据点、AECI 分数及多指标约束建议，均转述 Kaplan 2026 年 12 月 4 日在 Anthropic 研究站点发表的文章。文中亦写明两家实验室的损失标度与评测设置并不可直接对比。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
