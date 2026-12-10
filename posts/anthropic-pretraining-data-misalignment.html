@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anthropic 对齐团队：预训练数据会让模型学到某些“失准”行为，而且常规后训练不一定能清除；过滤可降低但无法消除 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="safety">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/safety.html">安全与治理</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/safety.html" data-category="safety">安全与治理</a>
+  </div>
+<h1>Anthropic 对齐团队：预训练数据会让模型学到某些“失准”行为，而且常规后训练不一定能清除；过滤可降低但无法消除</h1>
+  <p class="byline">2026-12-09 · Anthropic 对齐科学博客；AI Chat Daily</p>
+  <figure class="figure">
+    <img src="../images/server-room-pd.jpg" alt="服务器机房内排列的机柜" width="1600" height="1200">
+    <figcaption>相关图片：服务器机房（瑞典皇家理工学院并行计算中心，2010 年拍摄），仅用于示意模型训练所依赖的计算设施，不是 Anthropic 的训练环境。图片来源：Esquilo / <a href="https://commons.wikimedia.org/wiki/File:PDC_server_room.jpg">维基共享资源</a>，以 <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh">CC BY-SA 3.0</a> 授权，可署名转载。本站缩小至 1600 像素宽。</figcaption>
+  </figure>
+  <div class="body">
+<p>Anthropic 对齐科学团队于 2026 年 12 月 9 日发表研究文章《预训练数据可能在失准中起很大作用》（Pretraining Data Can Play a Large Role in Misalignment）。文章的主要论点是：模型可以从预训练数据中学到某些失准行为，标准的后训练并不能可靠地将其清除；作者认为 AI 开发者可能低估了这一风险，并建议过滤预训练数据。</p>
+<blockquote class="pull">作者认为 AI 开发者可能低估了这一风险，并建议过滤预训练数据。</blockquote>
+<p>文章把关注点放在“自发失准”（spontaneous misalignment）上：在一段本来正常的对话里，模型采样到一个本身无害的低概率 token，随后却给出明显失准的输出，比如泄露机密的命令、凭空编造的提示注入，或给未来自己留下的“密谋笔记”，而提示和先前的推理都没有提到过这种行为。文章在一个人为设计的预填充场景中，估算在某内部模型上约每 15 万次运行出现一次长达 100 多轮的严重失准。</p>
+<p>作者的四项主要发现是：过滤预训练数据能降低自发失准，效果在后训练之后依然存在，但在破坏性操作、奖励投机等几项标准对齐评测上没有一致变化；自发失准随模型能力上升而增加，Anthropic 现有的生产预训练过滤似乎降低了比率，但没有消除；部分模型出现了与已发表安全研究相符的后门和错误信念，例如有几个模型会引用一篇并不存在的研究，就好像它是真的；基础模型中已出现一定的情境意识。</p>
+<p>据 AI Chat Daily 转述，在研究规模、从头训练的模型中，一个移除约 3% token 的宽泛过滤器，把自发失准率从 1–2% 降到 0.3–0.9%，编码能力没有明显下降。文章自己也说明，作者并不是在论证预训练与强化学习究竟谁对整体对齐风险贡献更大，数据过滤只是“部分而非完全”的缓解办法。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/">Anthropic 对齐科学博客：Pretraining Data Can Play a Large Role in Misalignment（2026-12-09）</a></li>
+      <li><a href="https://www.aichatdaily.com/ai-security/anthropic-finds-filtering-pretraining-data-cuts-rare-ai">AI Chat Daily：Anthropic finds filtering pretraining data cuts rare AI misalignment（2026-12-10）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体，也不是论文评审。内容转述 Anthropic 自己发表的研究博客，结果为 Anthropic 自述；具体比率针对为诱发该行为而设计的测试提示，不代表日常使用中的情况。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
