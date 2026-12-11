@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google DeepMind 发布 AlphaFold Kinome：预测哪种激酶给蛋白质哪个位点“拨开关”，与 EMBL-EBI 向 AlphaFold 数据库加入六个物种逾 1.5 亿条预测 — Altaimobi今日早报</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">摘记 · 不是官方媒体</span>
+        <span class="nav-wordmark">Altaimobi今日早报</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="打开菜单"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="内容分类">
+      <a href="../categories/models.html">模型与产品</a>
+      <a href="../categories/safety.html">安全与治理</a>
+      <a href="../categories/research.html">开源与研究</a>
+      <a href="../categories/chips.html">芯片与算力</a>
+      <a href="../categories/policy.html">政策监管</a>
+      <a href="../categories/industry.html">产业与融资</a>
+      </nav>
+      <nav class="nav-util" aria-label="站点导航">
+        <a href="../index.html">首页</a>
+        <a href="../archive/index.html">月份存档</a>
+        <a href="../about.html">关于</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="移动菜单">
+      <a class="nav-cat" href="../categories/models.html">模型与产品</a>
+      <a class="nav-cat" href="../categories/safety.html">安全与治理</a>
+      <a class="nav-cat" href="../categories/research.html">开源与研究</a>
+      <a class="nav-cat" href="../categories/chips.html">芯片与算力</a>
+      <a class="nav-cat" href="../categories/policy.html">政策监管</a>
+      <a class="nav-cat" href="../categories/industry.html">产业与融资</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">首页</a>
+          <a href="../archive/index.html">月份存档</a>
+          <a href="../about.html">关于</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="research">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">首页</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/research.html">开源与研究</a>
+    <span class="sep">/</span>
+    <span>正文</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/research.html" data-category="research">开源与研究</a>
+  </div>
+<h1>Google DeepMind 发布 AlphaFold Kinome：预测哪种激酶给蛋白质哪个位点“拨开关”，与 EMBL-EBI 向 AlphaFold 数据库加入六个物种逾 1.5 亿条预测</h1>
+  <p class="byline">2026-12-10 · Google DeepMind 博客；EMBL</p>
+  <figure class="figure">
+    <img src="../images/embl-ebi-main-building-2020.jpg" alt="英国剑桥郡惠康基因组园区内的 EMBL-EBI 主楼" width="1600" height="900">
+    <figcaption>相关图片：EMBL 欧洲生物信息学研究所（EMBL-EBI）主楼，位于英国剑桥郡惠康基因组园区（2020 年拍摄）；AlphaFold 数据库由 EMBL-EBI 托管，图片不是发布现场。图片来源：Jeff Dowling / EMBL-EBI / <a href="https://commons.wikimedia.org/wiki/File:EMBL-EBI_Main_Building.jpg">维基共享资源</a>，以 <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh">CC BY-SA 4.0</a> 授权，可署名转载。本站缩小至 1600 像素宽，缩小后的副本仍为 CC BY-SA 4.0。</figcaption>
+  </figure>
+  <div class="body">
+<p>Google DeepMind 12 月 10 日发布分子生物学模型 AlphaFold Kinome。激酶（kinase）通过给目标蛋白的特定位点加上磷酸基团来“开关”蛋白质，协调细胞何时生长、分裂或修复 DNA 损伤。DeepMind 说，在各物种已知的蛋白磷酸化位点中，超过 95% 仍不知道是哪种激酶负责；AlphaFold Kinome 以 AlphaFold 3 为基础，把激酶、完整的目标蛋白和必要的化学辅因子放在三维空间里一起建模，来预测这些缺失的连接。</p>
+<blockquote class="pull">相当于把生物学家需要逐一验证的候选名单缩短近三分之二</blockquote>
+<p>在人类数据上，DeepMind 用全部 372 种活性丝氨酸/苏氨酸激酶对模型没见过的位点做测试：模型通常能把一个已知激酶排进前 12 名，而湿实验肽段筛选是前 33 名，相当于把生物学家需要逐一验证的候选名单缩短近三分之二。模型还给出两种置信度分数，在可信度“极低”的位点上会提示放弃预测，而不是硬给一个弱猜测。</p>
+<p>虽然只用人和小鼠数据训练，模型在与哺乳动物分化超过 10 亿年的裂殖酵母上，也把真实激酶排在 109 种活性激酶中的中位第 4 名。DeepMind 与弗朗西斯·克里克研究所 Paul Nurse 爵士的实验室合作，在活酵母中快速关闭细胞分裂激酶 Ark1；几分钟内，模型新预测的多个目标就失去了磷酸标记，证实了此前未被关联的靶点。</p>
+<p>DeepMind 与 EMBL 欧洲生物信息学研究所（EMBL-EBI）正在把超过 1.5 亿条激酶信号预测加入 AlphaFold 数据库，涵盖人、小鼠、果蝇、线虫、出芽酵母和裂殖酵母六个物种，可免费用于非商业研究；同时为 Google Antigravity 推出 AlphaFold Kinome 科学技能，让 AI 代理把这些预测与基因表达、细胞定位等数据结合起来。</p>
+  </div>
+  <div class="sources">
+    <p class="section">来源</p>
+    <ul>
+      <li><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">Google DeepMind：AlphaFold Kinome: Mapping the internal wiring of the cell（2026-12-10）</a></li>
+      <li><a href="https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/">EMBL：AlphaFold Database to integrate kinase data（2026-12-10）</a></li>
+      <li><a href="https://alphafold.ebi.ac.uk/">AlphaFold 蛋白质结构数据库（EMBL-EBI）</a></li>
+    </ul>
+  </div>
+  <p class="foot">摘记，不是官方媒体。文中性能数字均为 DeepMind 自己公布，尚未经外部独立核验。</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi今日早报</p>
+    <div class="footer-links">
+      <a href="../index.html">首页</a>
+      <a href="../categories/index.html">分类</a>
+      <a href="../archive/index.html">月份存档</a>
+      <a href="../about.html">关于</a>
+    </div>
+    <p class="footer-note">这里是近期人工智能新闻的摘记，不是官方媒体，也不代表任何实验室或政府。事实以所链出的原始报道为准。</p>
+  </footer>
+</body>
+</html>
