@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google DeepMind unveils CANOS-PST and CANOS-Switch, AI models that find ways to reroute power around grid congestion in milliseconds — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="research">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/research.html">Open Source &amp; Research</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/research.html" data-category="research">Open Source &amp; Research</a>
+  </div>
+<h1>Google DeepMind unveils CANOS-PST and CANOS-Switch, AI models that find ways to reroute power around grid congestion in milliseconds</h1>
+  <p class="byline">Dec 11, 2026 · Google DeepMind; The Next Web</p>
+  <figure class="figure">
+    <img src="../images/elia-phase-shifter-monceau-2006.jpg" alt="A 400 MVA phase-shifting transformer on a test bench" width="983" height="727">
+    <figcaption>Related image: a 400 MVA, 220/155 kV phase-shifting transformer built for Belgian grid operator Elia, photographed on the test bench at Monceau-sur-Sambre in February 2006. It shows the kind of equipment the new models steer; it is not DeepMind’s data or hardware. Credit: Philippe Mertens / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. <a href="https://commons.wikimedia.org/wiki/File:ELIA_PST_Monceau_400MVA.jpg">Original file page</a>.</figcaption>
+  </figure>
+  <div class="body">
+<p>Google DeepMind introduced two machine learning models on December 11, 2026, CANOS-PST and CANOS-Switch, that it says could help grid operators relieve power congestion in a fraction of the time traditional tools take. Congestion happens when a grid has enough power but not enough transmission capacity to route it where it is needed. DeepMind says US grid congestion costs exceeded $17 billion in 2025 and European congestion management reached an estimated €8.9 billion in 2024.</p>
+<blockquote class="pull">There is still significant work to move from research to live grid operations.</blockquote>
+<p>The models steer two kinds of existing hardware: phase-shifting transformers (PSTs), which control how much power flows along each line, and switches inside substations, which change how the grid is connected. Each model takes a snapshot of the grid and predicts physically valid control settings by pairing a graph neural network with an embedded differentiable power-flow solver. DeepMind says that in simulations they find routing options in milliseconds, orders of magnitude faster than conventional methods, without relying on costly generation changes.</p>
+<p>On synthetic datasets modeled on realistic US transmission networks and data from the ARPA-E Grid Optimization Competition, CANOS-PST cut total line overloads by 31% on a network with more than a thousand substations and 29 PSTs, matching a traditional optimizer but 2–3 orders of magnitude faster. CANOS-Switch cut overloads by 21% on a similar network with 15 switches, more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%). These figures come from DeepMind’s own simulations.</p>
+<p>There is still significant work to move from research to live grid operations. The two models control PSTs and switches separately, while real control rooms coordinate several types of equipment together, and before either model can be deployed it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations. DeepMind says it plans to collaborate with transmission system operators and energy researchers.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind: Easing power grid congestion with CANOS-PST &amp; CANOS-Switch (Dec 11, 2026)</a></li>
+      <li><a href="https://thenextweb.com/news/google-deepmind-canos-ai-power-grid-congestion">The Next Web: Google DeepMind’s AI finds ways round grid bottlenecks in milliseconds (Dec 11, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. The performance figures are DeepMind’s own results on synthetic networks; the models are research tools, not systems running on live grids.</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
