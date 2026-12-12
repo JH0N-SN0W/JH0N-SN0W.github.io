@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CrowdStrike: China-nexus group VAPOR PANDA has used the ARTEX AI hacking framework against about 290 organizations in nearly 60 countries and territories — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="safety">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/safety.html">Safety &amp; Governance</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/safety.html" data-category="safety">Safety &amp; Governance</a>
+  </div>
+<h1>CrowdStrike: China-nexus group VAPOR PANDA has used the ARTEX AI hacking framework against about 290 organizations in nearly 60 countries and territories</h1>
+  <p class="byline">Dec 10, 2026 · CrowdStrike; NBC News; Cybersecurity News</p>
+  <figure class="figure">
+    <img src="../images/password-protected-keyboard-2018.jpg" alt="A padlock resting on a computer keyboard" width="1600" height="1280">
+    <figcaption>Related image: a padlock on a keyboard (2018), used as a generic illustration of cybersecurity. It is not a picture of ARTEX, the attackers or any victim. Credit: mikemacmarketing / Flickr / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Password_Protected22.jpg">Original file page</a>. Resized by this site; the resized copy keeps the original licence.</figcaption>
+  </figure>
+  <div class="body">
+<p>CrowdStrike said on December 10, 2026 that VAPOR PANDA, a China-nexus adversary, has used ARTEX, a widely available agentic offensive framework, to target approximately 290 organizations in almost 60 countries and territories, calling it one of the largest agentic offensive framework attacks to date. CrowdStrike first reported the campaign on October 29, when it saw ARTEX used against more than 200 organizations from October 17. Cybersecurity News notes that the figure counts organizations targeted, not confirmed breaches.</p>
+<blockquote class="pull">The campaign’s scale almost certainly derived from the agent’s speed and persistence rather than from sophisticated operator capabilities.</blockquote>
+<p>The speed and breadth are what stand out. ARTEX agents attacked many targets at once, wrote their own code instead of using public tools and looked up vulnerabilities online during intrusions. CrowdStrike counts at least 357,953 LLM calls across 9,068 agent sessions; on the fastest tasks, agents reported a first high- or critical-severity finding within 11 minutes to 2.5 hours and achieved code execution on individual victims within roughly 6 to 16 hours. The approach was noisy, with more than 3 million password attempts in one task, but effective: a single 11-minute spray locked 129 of 135 accounts at one organization.</p>
+<p>CrowdStrike says a single operator likely directed the campaign, sending about 200 short Chinese-language prompts and supplying target lists, credentials, exploit code and attack guidance. Each task began with a list of root domains and a templated goal to get a webshell, domain host access and domain admin. In transcripts recovered from one ARTEX host, the agents consumed about 29 billion input tokens, which at public DeepSeek prices would cost roughly $1,400 to $2,800. Targets included foreign ministries, pharmaceutical, defense and semiconductor entities in the US, critical-minerals mining companies, and about 100 US think tanks, research centers and government agencies.</p>
+<p>CrowdStrike’s assessment is blunt. The campaign’s scale almost certainly derived from the agent’s speed and persistence rather than from sophisticated operator capabilities. It expects other China-nexus adversaries to adopt agentic frameworks such as ARTEX over the next 12 months, and says basic defenses such as patching, secrets management and authentication hardening, along with revoking credentials and blocking at the web application firewall, are what actually ended ARTEX’s access.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/">CrowdStrike: New Details on VAPOR PANDA’s Global ARTEX Campaign (Dec 10, 2026)</a></li>
+      <li><a href="https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/">CrowdStrike: VAPOR PANDA Uses AI-Driven ARTEX to Grow Global Espionage Campaign (Oct 29, 2026)</a></li>
+      <li><a href="https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896">NBC News: Chinese hackers use AI to target 290 organizations in sweeping campaign, CrowdStrike says (Dec 10, 2026)</a></li>
+      <li><a href="https://cybersecuritynews.com/artex-ai/">Cybersecurity News: CrowdStrike Warns Chinese Hackers Are Using ARTEX AI to Target 290 Organizations (Dec 11, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. The attribution, counts and cost estimates are CrowdStrike’s own findings and have not been independently verified here.</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
