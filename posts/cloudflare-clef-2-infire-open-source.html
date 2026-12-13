@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloudflare releases Clef 2, an open-weight decision model that reads up to 32 images per request, and open-sources its Rust inference engine Infire — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="models">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/models.html">Models &amp; Products</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/models.html" data-category="models">Models &amp; Products</a>
+  </div>
+<h1>Cloudflare releases Clef 2, an open-weight decision model that reads up to 32 images per request, and open-sources its Rust inference engine Infire</h1>
+  <p class="byline">Dec 11, 2026 · Cloudflare; The New Stack</p>
+  <figure class="figure">
+    <img src="../images/wikimedia-servers-2015.jpg" alt="Servers and fibre cables in a Wikimedia Foundation data center" width="1600" height="1067">
+    <figcaption>Related image: Wikimedia Foundation servers (photographed 2015), used to illustrate inference infrastructure. They are not Cloudflare equipment. Credit: VGrigas (WMF) / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015.jpg">Original file page</a>. Resized by this site; the resized copy keeps the original licence.</figcaption>
+  </figure>
+  <div class="body">
+<p>Cloudflare released Clef 2, the second generation of its open-weight decision models, on Workers AI on December 11, 2026. Decision models answer typed questions about an input, such as yes-or-no, multiple-choice or score questions, in a single pass. Clef 2 reads text, JSON and images, and the open weights are on Hugging Face under the Apache 2.0 license.</p>
+<blockquote class="pull">“Today, Infire is a generation behind other popular inference engines in its support for newer models and serving features,” Cloudflare systems engineer Sven Sauleau wrote.</blockquote>
+<p>Cloudflare says Clef 2 is built on a new mixture-of-experts Qwen4 backbone, responds in about 100 ms on a typical request, and is up to 2.7 times faster than the first Clef on long inputs. It accepts up to 32 images per request, up from 4, and costs the same as Clef: $0.24 per million input tokens, with no charge for output tokens. In Cloudflare’s own benchmark tables it scores higher than Jev 1.14 on every benchmark in its shortlist and leads decision models from OpenAI, Microsoft and Google on three benchmarks it scored.</p>
+<p>The same day, Cloudflare open-sourced Infire, the in-house Rust inference engine it announced in 2025. The New Stack reported that Cloudflare has no plans to use Infire for new model deployments because keeping up with fast-changing model architectures consumed too much engineering time. “Today, Infire is a generation behind other popular inference engines in its support for newer models and serving features,” Cloudflare systems engineer Sven Sauleau wrote.</p>
+<p>In Cloudflare’s benchmarks on servers with eight Nvidia H200 GPUs, Infire achieved up to 44% higher prefill throughput and 14% higher decode throughput than SGLang 0.5.18 running Kimi K2.7 Code. Cloudflare is releasing it under Apache 2.0 as a reference implementation and says it will build on open-source engines such as SGLang and vLLM going forward.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/">Cloudflare changelog: Introducing Clef 2, our most accurate decision model, now on Workers AI (Dec 11, 2026)</a></li>
+      <li><a href="https://blog.cloudflare.com/open-sourcing-infire/">Cloudflare Blog: Open-sourcing Infire, lessons from building an inference engine in Rust (Dec 11, 2026)</a></li>
+      <li><a href="https://thenewstack.io/cloudflare-infire-inference-engine/">The New Stack: Cloudflare open-sources its in-house inference engine, but won’t use it for new models (Dec 11, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Benchmark and speed figures are Cloudflare’s own and have not been independently verified.</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
