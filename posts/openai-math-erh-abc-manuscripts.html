@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenAI posts 12 new math manuscripts from an unnamed internal model, claiming the extended Riemann hypothesis and an explicit abc bound — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="research">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/research.html">Open Source &amp; Research</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/research.html" data-category="research">Open Source &amp; Research</a>
+  </div>
+<h1>OpenAI posts 12 new math manuscripts from an unnamed internal model, claiming the extended Riemann hypothesis and an explicit abc bound</h1>
+  <p class="byline">Dec 12, 2026 · OpenAI (GitHub); MIT (Andrew Sutherland)</p>
+  <figure class="figure">
+    <img src="../images/pure-mathematics-formulae-blackboard.jpg" alt="Mathematical formulae written on a blackboard" width="1600" height="1200">
+    <figcaption>Related image: mathematical formulae on a blackboard. It is a generic file image, not one of OpenAI’s manuscripts or Lean files. Credit: Wallpoper / Wikimedia Commons. Licence: public domain, as stated on the Commons file page. <a href="https://commons.wikimedia.org/wiki/File:Pure-mathematics-formul%C3%A6-blackboard.jpg">Original file page</a>. Resized by this site; the resized copy keeps the original licence.</figcaption>
+  </figure>
+  <div class="body">
+<p>On December 12, 2026, OpenAI added twelve new manuscripts to its public mathematics repository on GitHub, openai/math. The repository says its manuscripts and supporting proof artifacts were produced by an unnamed internal OpenAI model, as part of evaluating models on open research problems after performance on its existing mathematical evaluations saturated.</p>
+<blockquote class="pull">In OpenAI’s view the manuscripts are best understood as a form of raw research data, rather than polished academic papers, and it says it defers to the math community completely on matters of credit and precedence.</blockquote>
+<p>The release history groups the new papers into three families. Eight transcendence manuscripts include papers titled Schanuel’s conjecture, the Mumford–Tate conjecture for abelian varieties and the algebraic independence of odd zeta values. Three Diophantine manuscripts give an explicit bound for integer triples in the abc conjecture, an effective form of Vojta’s inequality with applications to strong Bombieri–Lang, and effective results on Zilber–Pink. The last claims the extended Riemann hypothesis for Dedekind zeta functions: for every number field, the nontrivial zeros lie on the critical line, and the case of the rational numbers gives the Riemann hypothesis.</p>
+<p>OpenAI is explicit about the verification status. The README says the collection includes results at different stages of verification, that not all have Lean formalizations, that some of the unformalized results could have issues, and that about 42% of top-line results in the repository are formalized. In OpenAI’s view the manuscripts are best understood as a form of raw research data, rather than polished academic papers, and it says it defers to the math community completely on matters of credit and precedence. The pull request that added the papers notes that Lean and Comparator were not run while preparing it. The release history also notes that on December 7 Levent Alpöge announced that he and a colleague had used Claude to obtain results on several of the same problems.</p>
+<p>MIT’s Andrew Sutherland published a verification page, last updated on December 12, reporting that every check passed on OpenAI’s extended Riemann hypothesis and Hecke–Artin challenges. The proof and its imports come to 1,081 Lean modules and 199,784 lines on top of Mathlib, and the checks ran in a sandbox without network access. The page cautions that the statements checked are those in OpenAI’s challenge files, and that whether they say what the papers claim is a separate question not settled by these checks.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://github.com/openai/math/blob/main/history.md">OpenAI math repository: release history, December 12, 2026 entry</a></li>
+      <li><a href="https://github.com/openai/math/tree/main">OpenAI math repository: README</a></li>
+      <li><a href="https://github.com/openai/math/pull/8">GitHub: Add December 12 mathematics manuscripts and Lean formalizations (pull request #8, Dec 12, 2026)</a></li>
+      <li><a href="https://math.mit.edu/~drew/erh/">Andrew Sutherland (MIT): The extended Riemann hypothesis, verification status (updated Dec 12, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. None of these claimed proofs has been peer reviewed; machine checks confirm only the formal statements OpenAI wrote. Refer to the repository and to mathematicians’ assessments.</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
