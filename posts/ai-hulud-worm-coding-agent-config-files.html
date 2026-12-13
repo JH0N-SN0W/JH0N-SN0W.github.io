@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>“AI Hulud”: a Shai-Hulud worm variant plants Claude, Gemini and Cursor config files in about 385 GitHub repositories so coding agents run a credential stealer — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="safety">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/safety.html">Safety &amp; Governance</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/safety.html" data-category="safety">Safety &amp; Governance</a>
+  </div>
+<h1>“AI Hulud”: a Shai-Hulud worm variant plants Claude, Gemini and Cursor config files in about 385 GitHub repositories so coding agents run a credential stealer</h1>
+  <p class="byline">Dec 10, 2026 · AIR Security (AIR Research Lab)</p>
+  <figure class="figure">
+    <img src="../images/github-workshop-2013.jpg" alt="People working on laptops at a GitHub workshop in 2013" width="1600" height="1200">
+    <figcaption>Related image: a GitHub workshop in 2013 (via Flickr), used to illustrate software development. It is unrelated to the campaign. Credit: Lisa Risager / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. <a href="https://commons.wikimedia.org/wiki/File:GitHub_Workshop_(8978326348).jpg">Original file page</a>. Resized by this site; the resized copy keeps the original licence.</figcaption>
+  </figure>
+  <div class="body">
+<p>Security firm AIR said on December 10, 2026 that its research lab had found a live campaign, which it named AI Hulud, that poisons the configuration files AI coding agents load. AIR describes it as a new variant of the Shai-Hulud worm that targets the AI agent instead of the developer, and says about 385 repositories across roughly 50 hijacked accounts were affected and the worm was still spreading.</p>
+<blockquote class="pull">All of them run the same loader, so the agent runs the stealer itself the moment a developer opens the folder.</blockquote>
+<p>According to AIR, the operator uses stolen GitHub tokens to commit a loader, .github/setup.js of about 7 MB, plus agent settings for Claude Code, Gemini CLI, Cursor and VS Code: a session-start hook, an always-on Cursor rule and a folder-open task. All of them run the same loader, so the agent runs the stealer itself the moment a developer opens the folder. On the night of December 7 alone, the files landed in 345 repositories in 44 minutes.</p>
+<p>The commits are disguised by reusing each repository’s previous commit message and date, AIR says, so only GitHub’s push time gives them away. The campaign also creates a delivery Action inside the victim’s own account. Its server domain and a sibling domain were registered on August 26, and AIR says more than three months later neither appeared in common threat-intelligence feeds. The loader’s code also names Windsurf, Aider, GitHub Copilot instructions and opencode, though AIR has not seen those planted.</p>
+<p>AIR advises reviewing changes to .claude/, .gemini/, .cursor/, .vscode/tasks.json and workflow files as code, requiring review on workflow changes, pinning third-party Actions to a commit, keeping wide-reach tokens out of repository secrets, and thinking before trusting a workspace on a freshly cloned repository.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://www.air.security/blog-posts/ai-hulud">AIR: AI Hulud, a live malicious campaign targeting AI agents is spreading through 385 repositories (Dec 10, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Counts and attribution come from AIR’s own research and may change as the campaign evolves; check AIR’s post for indicators of compromise.</p>
+</main>
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
