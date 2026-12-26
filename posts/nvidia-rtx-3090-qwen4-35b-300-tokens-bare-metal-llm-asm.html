@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developer pushes Alibaba’s Qwen4-35B past 300 tokens per second on an NVIDIA RTX 3090 without Windows, Linux or CUDA — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/pv.js" defer></script>
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<div class="wrap">
+<main class="article" data-category="chips">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/chips.html">Chips &amp; Compute</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/chips.html" data-category="chips">Chips &amp; Compute</a>
+  </div>
+<h1>Developer pushes Alibaba’s Qwen4-35B past 300 tokens per second on an NVIDIA RTX 3090 without Windows, Linux or CUDA</h1>
+  <p class="byline">Dec 26, 2026 · Wccftech</p>
+  <figure class="figure">
+    <img src="../images/nvidia-hq-santa-clara.jpg" alt="Exterior of NVIDIA’s headquarters building in Santa Clara, California" width="1600" height="979">
+    <figcaption>Related image: NVIDIA’s headquarters in Santa Clara, California (photographed 2018), illustrating the GPU maker rather than the RTX 3090 hardware or developer benchmark setup. Credit: Coolcaesar / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg">Original file page</a>. Resized by this site.</figcaption>
+  </figure>
+  <div class="body">
+<p>Independent developer Alexey Fateev has demonstrated Alibaba’s Qwen4-35B-A3B model running at more than 300 tokens per second on a single six-year-old NVIDIA GeForce RTX 3090, without Windows, Linux or NVIDIA’s CUDA software stack, Wccftech reported on December 26, 2026.</p>
+<p>The result comes from Fateev’s open-source llm.asm project, an inference engine written in x86-64 assembly and NVIDIA Ampere’s native SASS instruction set that drives the GPU’s Tensor Cores and memory directly at a low level.</p>
+<blockquote class="pull">In figures shared by Fateev, the latest version of llm.asm doubled his previous ~150 tokens-per-second mark and reached roughly 2.6 times the 115 tokens per second he reported for llama.cpp on the same 24 GB graphics card.</blockquote>
+<p>In figures shared by Fateev, the latest version of llm.asm doubled his previous ~150 tokens-per-second mark and reached roughly 2.6 times the 115 tokens per second he reported for llama.cpp on the same 24 GB graphics card.</p>
+<p>Earlier documentation for the project showed a quantized version of Qwen4-35B-A3B running with a 65,536-token context window in about 22 GB of the RTX 3090’s 24 GB of GDDR6X memory, following an earlier experiment that booted an ordinary PC straight into Qwen3.5-9B from a 16 GB USB drive.</p>
+<p>Asked how much of the speedup came from bypassing Linux, Fateev noted that removing the operating system itself was unlikely to explain most of the gain, pointing instead to the custom low-level kernels.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/">Wccftech: NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA (Dec 26, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Throughput figures and technical details are as reported by Wccftech from developer Alexey Fateev’s demonstration.</p>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
