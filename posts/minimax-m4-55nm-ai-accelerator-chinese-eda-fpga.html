@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiniMax says its M4 model designed a 55nm AI accelerator with Chinese chip-design tools, though the design has only run on FPGAs — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/pv.js" defer></script>
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<div class="wrap">
+<main class="article" data-category="chips">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/chips.html">Chips &amp; Compute</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/chips.html" data-category="chips">Chips &amp; Compute</a>
+  </div>
+<h1>MiniMax says its M4 model designed a 55nm AI accelerator with Chinese chip-design tools, though the design has only run on FPGAs</h1>
+  <p class="byline">Dec 27, 2026 · Tom’s Hardware</p>
+  <figure class="figure">
+    <img src="../images/tsmc-fab-18.jpg" alt="TSMC Fab 18 in the Southern Taiwan Science Park" width="1600" height="1067">
+    <figcaption>Related image: TSMC Fab 18 in the Southern Taiwan Science Park (photographed May 2025), used to illustrate semiconductor manufacturing. It is not a MiniMax facility, and the MiniMax design has not been fabricated. Credit: 4300streetcar / Wikimedia Commons. Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://commons.wikimedia.org/wiki/File:TSMC_Fab_18_May_2025.jpg">Original file page</a>. Resized by this site; the resized copy keeps the original licence.</figcaption>
+  </figure>
+  <div class="body">
+<p>Chinese AI lab MiniMax says its M4 model took an AI accelerator from a written specification to a finished chip layout using seven Chinese-made design tools, Tom’s Hardware reported on December 27, 2026.</p>
+<p>The layout is for a 55nm process from ICsprout. Tom’s Hardware said that node is many generations behind the TSMC 4N process used for Nvidia’s RTX PRO 6000 GPUs, but is mature and can be handled at Chinese foundries. The design has been tested on FPGAs, not in silicon.</p>
+<blockquote class="pull">The design has been tested on FPGAs, not in silicon.</blockquote>
+<p>The circuit handles attention, the step in which a model determines which earlier parts of a conversation matter for the next token. MiniMax Sparse Attention skips most of that work by computing only on selected blocks. The ChipGPT team at the Chinese Academy of Sciences’ Institute of Computing Technology worked out the architecture, and M4 then wrote the RTL and the tests and ran the design tools. Engineers still define the architecture, set pass/fail marks and give final signoff.</p>
+<p>The design ran on two kinds of FPGA systems, both at 100 MHz, and passed 49.2 million sets of test inputs without an incorrect output bit. The FPGA also handled part of the attention math for MiniMax’s H3 video model while a GPU did the rest, producing a five-second clip with stereo sound.</p>
+<p>MiniMax claims up to 7.86 times the energy efficiency of an RTX PRO 6000 in one workload. Tom’s Hardware said the figure comes from the project team’s own evaluation, that it is not clear how the numbers were derived, and that the result is from one specific attention job and cannot be applied universally.</p>
+<p>By MiniMax’s figures, the 55nm layout covers 12.05 mm², with about 4.275 million logic gates and power of 308 mW at 1.2V and 100 MHz. MiniMax has not announced a test chip. Tom’s Hardware said the company signed chip-design agreements with Empyrean, Primarius, Giga Design Automation and Xpeedic.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas">Tom’s Hardware: Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software (Dec 27, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Design figures and efficiency claims are as reported by Tom’s Hardware, citing MiniMax.</p>
+</main>
+
+  </div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
