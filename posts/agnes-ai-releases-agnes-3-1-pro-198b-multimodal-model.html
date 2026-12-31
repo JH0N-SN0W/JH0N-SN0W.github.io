@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agnes AI releases Agnes 3.1 Pro, a 198B-parameter multimodal model with 1M context and 3D generation — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/pv.js" defer></script>
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="models">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/models.html">Models &amp; Products</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/models.html" data-category="models">Models &amp; Products</a>
+  </div>
+  <h1>Agnes AI releases Agnes 3.1 Pro, a 198B-parameter multimodal model with 1M context and 3D generation</h1>
+  <p class="byline">Dec 31, 2026 · Hugging Face; The Open Weights</p>
+  <figure class="figure">
+    <img src="../images/wikimedia-servers-2015.jpg" alt="Server racks and network cabling inside a Wikimedia Foundation data center" width="1600" height="1067">
+    <figcaption>Related image: Wikimedia Foundation server racks and fiber cabling (photographed 2015), illustrating large-scale model hosting infrastructure rather than Agnes AI’s systems. Credit: VGrigas (WMF) / Wikimedia Commons. License: <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, which permits reuse with attribution and requires adaptations to share the same license. <a href="https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers_2015.jpg">Original file page</a>. Resized by this site. The resized copy keeps the original license.</figcaption>
+  </figure>
+  <div class="body">
+<p>Agnes AI released open weights for Agnes 3.1 Pro on December 31 via Hugging Face, introducing a 198-billion-parameter multimodal mixture-of-experts model designed for coding agents, office document tasks, scientific reasoning, and 3D scene generation.</p>
+<p>The model accepts text, images, and video inputs, supports a context window of up to 1 million tokens, and includes native tool calling alongside adjustable reasoning effort levels ranging from off to xhigh. Its architecture combines a 147B-parameter language model with a 51B-parameter n-gram table that can reside in ordinary system memory and a 0.45B vision encoder.</p>
+<p>Each expert block contains 512 routed experts, with 10 selected per token plus one shared expert, keeping active language parameters at roughly 8.3 billion per token. Agnes AI also incorporates a looped-depth design in its 56-layer text stack, running a group of middle layers more than once per token to add compute without expanding parameter count.</p>
+<p>For 3D workflows, Agnes AI says a single plain-language prompt can generate a real-time browser-rendered 3D scene, and when paired with a software harness the model can drive professional modeling tools by comparing renders against reference photos and refining geometry iteratively.</p>
+<blockquote class="pull">Each expert block contains 512 routed experts, with 10 selected per token plus one shared expert, keeping active language parameters at roughly 8.3 billion per token.</blockquote>
+<p>Weights are distributed under a custom license (Qwen Community License 1.0), meaning commercial adopters must review its terms. Independent coverage noted strong maker-reported coding and office scores, including 79.6 on DeepSWE 1.1, alongside a weaker terminal benchmark result and roughly 345 GB of GPU memory needed in BF16 precision.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Pro">Hugging Face: Agnes-AI/Agnes-3.1-Pro model repository (Dec 31, 2026)</a></li>
+      <li><a href="https://theopenweights.com/news/agnes-3-1-pro-gaqm">The Open Weights: Agnes 3.1 Pro: coding, 3D and a custom license (Dec 31, 2026)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Details are as reported by Hugging Face and The Open Weights.</p>
+</main>
+</div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
