@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arcee AI releases Neo-Flash-Base and Neo-Lite-Base open-weight language models with 512K context — Altaimobi Morning Brief</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/pv.js" defer></script>
+</head>
+<body>
+  <div class="toprule"></div>
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a class="nav-brand" href="../index.html">
+        <span class="nav-kicker">Summaries of public reporting · not an official outlet</span>
+        <span class="nav-wordmark">Altaimobi Morning Brief</span>
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
+      <nav class="nav-cats" aria-label="Categories">
+      <a href="../categories/models.html">Models &amp; Products</a>
+      <a href="../categories/safety.html">Safety &amp; Governance</a>
+      <a href="../categories/research.html">Open Source &amp; Research</a>
+      <a href="../categories/chips.html">Chips &amp; Compute</a>
+      <a href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a href="../categories/industry.html">Industry &amp; Funding</a>
+      </nav>
+      <nav class="nav-util" aria-label="Site navigation">
+        <a href="../index.html">Home</a>
+        <a href="../archive/index.html">Monthly archive</a>
+        <a href="../about.html">About</a>
+      </nav>
+      <nav class="nav-mobile" aria-label="Mobile menu">
+      <a class="nav-cat" href="../categories/models.html">Models &amp; Products</a>
+      <a class="nav-cat" href="../categories/safety.html">Safety &amp; Governance</a>
+      <a class="nav-cat" href="../categories/research.html">Open Source &amp; Research</a>
+      <a class="nav-cat" href="../categories/chips.html">Chips &amp; Compute</a>
+      <a class="nav-cat" href="../categories/policy.html">Policy &amp; Regulation</a>
+      <a class="nav-cat" href="../categories/industry.html">Industry &amp; Funding</a>
+        <div class="nav-mobile-util">
+          <a href="../index.html">Home</a>
+          <a href="../archive/index.html">Monthly archive</a>
+          <a href="../about.html">About</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+<div class="wrap">
+<main class="article" data-category="models">
+  <div class="crumb-row">
+    <a class="crumb" href="../index.html">Home</a>
+    <span class="sep">/</span>
+    <a class="crumb" href="../categories/models.html">Models &amp; Products</a>
+    <span class="sep">/</span>
+    <span>Article</span>
+  </div>
+  <div class="article-meta">
+    <a class="cat-pill" href="../categories/models.html" data-category="models">Models &amp; Products</a>
+  </div>
+  <h1>Arcee AI releases Neo-Flash-Base and Neo-Lite-Base open-weight language models with 512K context</h1>
+  <p class="byline">Jan 1, 2027 · Unite.AI</p>
+  <figure class="figure">
+    <img src="../images/github-workshop-2013.jpg" alt="Software developers collaborating with laptops during a technical workshop" width="1600" height="979">
+    <figcaption>Related image: Developers working on laptops at a software workshop (photographed 2013), illustrating open-weight model development rather than Arcee AI’s own offices. Credit: Lisa Risager / Wikimedia Commons. License: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, which permits reuse with attribution and requires adaptations to share the same license. <a href="https://commons.wikimedia.org/wiki/File:GitHub_Workshop_(8978326348).jpg">Original file page</a>. Resized by this site. The resized copy keeps the original license.</figcaption>
+  </figure>
+  <div class="body">
+<p>Arcee AI released two open-weight base language models—Neo-Flash-Base and Neo-Lite-Base—on January 1, 2027, making both checkpoints available for download and fine-tuning under version 1.1 of the OpenMDW License, Unite.AI reported.</p>
+<p>The models are the first releases in Arcee’s second-generation Neo family and support 524,288-token (512K) context windows. Both are raw pretrained base models intended for text completion and custom post-training rather than ready-to-use chat assistants, with instruction-tuned Neo models and a technical report planned to follow.</p>
+<p>Neo-Flash-Base contains 426 billion total parameters across 576 routed experts and one shared expert per layer, activating 7.04 billion parameters in a single pass. Its middle 24 layers loop three times with shared weights between 12 initial and 12 final layers, doubling effective depth from 48 to 96 layers and bringing total weight activations to 13.19 billion per token.</p>
+<p>Neo-Lite-Base contains 206 billion total parameters across 512 routed experts plus one shared expert, activating just 4.07 billion parameters per token. Trained earlier for internal use on 65 trillion tokens—what Arcee describes as the largest publicly reported token budget for an open-weight language model—Neo-Lite complements Neo-Flash’s newer 18-trillion-token training run.</p>
+<blockquote class="pull">Both are raw pretrained base models intended for text completion and custom post-training rather than ready-to-use chat assistants, with instruction-tuned Neo models and a technical report planned to follow.</blockquote>
+<p>Hardware requirements remain hefty: full BF16 downloads run about 852 GB for Neo-Flash and 413 GB for Neo-Lite, while prepacked four-way expert-parallel checkpoints measure roughly 340 GB and 215 GB and were tested by Arcee on four Nvidia GB300 GPUs.</p>
+  </div>
+  <div class="sources">
+    <p class="section">Sources</p>
+    <ul>
+      <li><a href="https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/">Unite.AI: Arcee AI Makes Two Neo Base Models Available For Fine-Tuning (Jan 1, 2027)</a></li>
+      <li><a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">Arcee AI: Neo-Flash & Neo-Lite: Looped, Ultra-Sparse MoEs (Jan 1, 2027)</a></li>
+    </ul>
+  </div>
+  <p class="foot">A summary of public reporting, not an official media outlet. Details are as reported by Unite.AI and Arcee AI.</p>
+</main>
+</div>
+
+  <footer class="site-footer">
+    <p class="footer-brand">Altaimobi Morning Brief</p>
+    <div class="footer-links">
+      <a href="../index.html">Home</a>
+      <a href="../categories/index.html">Categories</a>
+      <a href="../archive/index.html">Monthly archive</a>
+      <a href="../about.html">About</a>
+    </div>
+    <p class="footer-note">Summaries of recent AI and tech news. This is not an official media outlet and does not represent any lab or government. Facts rest on the original reporting linked from each story.</p>
+  </footer>
+</body>
+</html>
